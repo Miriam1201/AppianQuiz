@@ -12,8 +12,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-seri
 .screen{display:none;width:100%;max-width:480px;flex-direction:column;padding-bottom:32px;}
 .screen.active{display:flex;}
 button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appearance:none;appearance:none;border:none;background:none;color:inherit;}
-
-/* HOME */
 #home{min-height:100vh;justify-content:center;align-items:center;padding:28px 20px;gap:18px;background:radial-gradient(ellipse at 60% 20%,#1e2a4a 0%,var(--bg) 70%);}
 .logo-icon{width:68px;height:68px;border-radius:20px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-size:34px;box-shadow:0 8px 32px #4f7fff44;}
 .logo-title{font-size:26px;font-weight:800;letter-spacing:-0.5px;margin-top:8px;}
@@ -31,8 +29,6 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
 .mode-btn .badge{font-size:10px;font-weight:700;padding:2px 7px;border-radius:10px;margin-top:3px;display:inline-block;}
 .badge-time{background:#2a1e0a;color:var(--warn);}
 .badge-count{background:#1e2a1e;color:var(--correct);}
-
-/* CONFIG */
 #config{min-height:100vh;justify-content:center;align-items:center;padding:24px 18px;gap:16px;}
 #config h2{font-size:20px;font-weight:800;text-align:center;}
 .config-group{width:100%;}
@@ -43,23 +39,17 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
 .config-input{width:100%;padding:12px 14px;border-radius:10px;background:var(--surface);border:1.5px solid var(--border);color:var(--text);font-size:16px;-webkit-appearance:none;appearance:none;}
 .config-input:focus{outline:none;border-color:var(--accent);}
 .start-btn{width:100%;padding:15px;border-radius:var(--radius);background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;font-size:16px;font-weight:800;margin-top:8px;touch-action:manipulation;}
-
-/* QUIZ HEADER */
 .quiz-header{position:-webkit-sticky;position:sticky;top:0;z-index:10;background:var(--bg);padding:12px 18px 10px;border-bottom:1px solid var(--border);}
 .header-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
 .back-btn{color:var(--muted);font-size:18px;padding:4px 8px;}
 .q-counter{font-size:13px;color:var(--muted);font-weight:600;}
 .header-right{display:flex;align-items:center;gap:10px;}
 .q-score{font-size:13px;color:var(--accent);font-weight:700;}
-
-/* TIMER */
 .timer-wrap{display:flex;align-items:center;gap:5px;}
-.timer-display{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0.5px;min-width:52px;text-align:right;}
+.timer-display{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;min-width:52px;text-align:right;}
 .timer-display.normal{color:var(--correct);}
 .timer-display.warn{color:var(--warn);}
 .timer-display.danger{color:var(--wrong);}
-.timer-icon{font-size:13px;}
-
 .progress-bar{height:4px;background:var(--surface2);border-radius:2px;overflow:hidden;}
 .progress-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:2px;transition:width .3s ease;}
 .timer-bar{height:4px;background:var(--surface2);border-radius:2px;overflow:hidden;margin-top:4px;}
@@ -67,9 +57,7 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
 .timer-bar-fill.normal{background:var(--correct);}
 .timer-bar-fill.warn{background:var(--warn);}
 .timer-bar-fill.danger{background:var(--wrong);}
-
-/* QUIZ BODY */
-.quiz-body{flex:1;padding:18px 18px;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.quiz-body{flex:1;padding:18px;overflow-y:auto;-webkit-overflow-scrolling:touch;}
 .q-type-badge{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:3px 9px;border-radius:20px;margin-bottom:12px;}
 .badge-radio{background:#1e2a4a;color:var(--accent);}
 .badge-check{background:#2a1e3e;color:var(--accent2);}
@@ -107,16 +95,12 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
 .quiz-footer{padding:10px 18px 0;}
 .next-btn{width:100%;padding:15px;background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:var(--radius);color:white;font-size:16px;font-weight:700;display:none;touch-action:manipulation;}
 .next-btn.show{display:block;}
-
-/* TIME UP OVERLAY */
 .timeup-overlay{position:fixed;inset:0;background:#0f1117ee;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;z-index:100;padding:32px;}
 .timeup-overlay.show{display:flex;}
 .timeup-icon{font-size:64px;}
 .timeup-title{font-size:28px;font-weight:800;color:var(--wrong);}
 .timeup-sub{font-size:15px;color:var(--muted);text-align:center;}
 .timeup-btn{width:100%;max-width:300px;padding:16px;border-radius:var(--radius);background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;font-size:16px;font-weight:800;touch-action:manipulation;}
-
-/* RESULTS */
 #results{min-height:100vh;justify-content:flex-start;align-items:center;padding:36px 20px;background:radial-gradient(ellipse at 40% 80%,#1a2a3a 0%,var(--bg) 70%);}
 .result-icon{font-size:56px;margin-bottom:6px;}
 .result-title{font-size:24px;font-weight:800;text-align:center;margin-bottom:4px;}
@@ -131,7 +115,7 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
 .result-stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;width:100%;margin-bottom:18px;}
 .rs{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:12px;text-align:center;}
 .rs .n{font-size:22px;font-weight:800;}.rs .l{font-size:10px;color:var(--muted);text-transform:uppercase;margin-top:2px;}
-.n.green{color:var(--correct);}.n.red{color:var(--wrong);}.n.warn{color:var(--warn);}.n.blue{color:var(--accent);}
+.n.green{color:var(--correct);}.n.red{color:var(--wrong);}.n.warn{color:var(--warn);}
 .result-time-box{width:100%;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;text-align:center;margin-bottom:18px;}
 .result-time-box .tval{font-size:28px;font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums;}
 .result-time-box .tlbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.8px;margin-top:3px;}
@@ -139,8 +123,6 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
 .r-btn{padding:14px;border-radius:var(--radius);font-size:15px;font-weight:700;touch-action:manipulation;}
 .r-btn-p{background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;}
 .r-btn-s{background:var(--surface);border:1px solid var(--border);color:var(--text);}
-
-/* REVIEW */
 #review{min-height:100vh;padding:0;}
 .review-header{padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px;}
 .review-header h2{font-size:17px;font-weight:800;}
@@ -155,7 +137,6 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
 </head>
 <body>
 
-<!-- HOME -->
 <div id="home" class="screen active">
   <div style="display:flex;flex-direction:column;align-items:center;gap:6px;">
     <div class="logo-icon">&#9889;</div>
@@ -174,27 +155,18 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
     </button>
     <button class="mode-btn" id="btn-exam60">
       <span class="icon">&#9201;</span>
-      <div>
-        <div class="mtitle">Exam Simulation</div>
-        <div class="msub">60 questions</div>
-        <span class="badge badge-time">&#9201; 60 min countdown</span>
-      </div>
+      <div><div class="mtitle">Exam Simulation</div><div class="msub">60 questions</div>
+      <span class="badge badge-time">&#9201; 60 min countdown</span></div>
     </button>
     <button class="mode-btn" id="btn-exam100">
       <span class="icon">&#127942;</span>
-      <div>
-        <div class="mtitle">Full Exam</div>
-        <div class="msub">100 questions</div>
-        <span class="badge badge-count">&#9650; Stopwatch</span>
-      </div>
+      <div><div class="mtitle">Full Exam</div><div class="msub">100 questions</div>
+      <span class="badge badge-count">Stopwatch</span></div>
     </button>
     <button class="mode-btn" id="btn-full">
       <span class="icon">&#128218;</span>
-      <div>
-        <div class="mtitle">Full Practice</div>
-        <div class="msub">All 269 questions</div>
-        <span class="badge badge-count">&#9650; Stopwatch</span>
-      </div>
+      <div><div class="mtitle">Full Practice</div><div class="msub">All 269 questions</div>
+      <span class="badge badge-count">Stopwatch</span></div>
     </button>
     <button class="mode-btn" id="btn-custom">
       <span class="icon">&#127919;</span>
@@ -203,7 +175,6 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
   </div>
 </div>
 
-<!-- CONFIG -->
 <div id="config" class="screen">
   <button class="back-btn" id="cfg-back" style="align-self:flex-start;margin:16px 18px 0;">&#8592; Back</button>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 18px;gap:16px;">
@@ -224,7 +195,6 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
   </div>
 </div>
 
-<!-- QUIZ -->
 <div id="quiz" class="screen">
   <div class="quiz-header">
     <div class="header-row">
@@ -233,7 +203,7 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
       <div class="header-right">
         <span class="q-score" id="q-score">0 &#10003;</span>
         <div class="timer-wrap" id="timer-wrap" style="display:none;">
-          <span class="timer-icon">&#9201;</span>
+          <span>&#9201;</span>
           <span class="timer-display normal" id="timer-display">60:00</span>
         </div>
       </div>
@@ -247,15 +217,13 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
   <div class="quiz-footer"><button class="next-btn" id="next-btn">Next &#8594;</button></div>
 </div>
 
-<!-- TIME UP OVERLAY -->
 <div class="timeup-overlay" id="timeup-overlay">
   <div class="timeup-icon">&#9200;</div>
   <div class="timeup-title">Time's Up!</div>
-  <div class="timeup-sub">The 60 minutes are over.<br>Let's see how you did.</div>
+  <div class="timeup-sub">60 minutes are over.<br>Let's see how you did.</div>
   <button class="timeup-btn" id="timeup-btn">See Results &#8594;</button>
 </div>
 
-<!-- RESULTS -->
 <div id="results" class="screen">
   <div class="result-icon" id="result-emoji">&#127881;</div>
   <div class="result-title" id="result-title">Quiz Complete!</div>
@@ -284,7 +252,6 @@ button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-appe
   </div>
 </div>
 
-<!-- REVIEW -->
 <div id="review" class="screen">
   <div class="review-header">
     <button class="back-btn" id="review-back">&#8592;</button>
@@ -388,18 +355,9 @@ var QUESTIONS=[
     "tipo": "Radio",
     "q": "Which statement describes the behavior of nodes marked as “problematic” in a process?",
     "opts": [
-      "The process is paused.
-Parallel paths in the process are stopped.
-No alerts are sent.
-These nodes are included in the num_problem_tasks process metric in process reports.",
-      "The process is paused. 
-Parallel paths in the process are stopped. 
-An alert Is sent to the process initiator. 
-These nodes are included in the num_problem_tasks process metric in process reports.",
-      "The process is not paused. 
-Parallel paths in the process continue to proceed. 
-An alert is sent to the appropriate recipients (usually admins). 
-These nodes are not included in the num_problem_tasks process metric in process reports."
+      "The process is paused.\nParallel paths in the process are stopped.\nNo alerts are sent.\nThese nodes are included in the num_problem_tasks process metric in process reports.",
+      "The process is paused. \nParallel paths in the process are stopped. \nAn alert Is sent to the process initiator. \nThese nodes are included in the num_problem_tasks process metric in process reports.",
+      "The process is not paused. \nParallel paths in the process continue to proceed. \nAn alert is sent to the appropriate recipients (usually admins). \nThese nodes are not included in the num_problem_tasks process metric in process reports."
     ],
     "ans": "opcion_c"
   },
@@ -441,24 +399,9 @@ These nodes are not included in the num_problem_tasks process metric in process 
     "tipo": "Radio",
     "q": "You want to replace any invalid email addresses in a list of email addresses with the word ‘invalid’. A rule already exists within your application which determines if an email address format is valid: “MAIL_isValidEmail()”. This rule takes in a single email address and returns either “True” or False”. Which code snippet will return the desired output?",
     "opts": [
-      "rule!MAIL_isValidEmail (
- email: 
-       a!foreach(
-             ri!inputValues
-  )
-)",
-      "a!foreach(
-  items: ri!inputValues,
-  expression: if(
-    rule!MAIL_isValidEmail(email: fv!item),
-    fv!item,
-    \"invalid\"
-  )
-)",
-      "a!foreach(
-  expression: ri!inputValues,
-  items: rule!MAIL_isValidEmail(email: fv!item)
-)"
+      "rule!MAIL_isValidEmail (\n email: \n       a!foreach(\n             ri!inputValues\n  )\n)",
+      "a!foreach(\n  items: ri!inputValues,\n  expression: if(\n    rule!MAIL_isValidEmail(email: fv!item),\n    fv!item,\n    \"invalid\"\n  )\n)",
+      "a!foreach(\n  expression: ri!inputValues,\n  items: rule!MAIL_isValidEmail(email: fv!item)\n)"
     ],
     "ans": "opcion_b"
   },
@@ -983,11 +926,7 @@ These nodes are not included in the num_problem_tasks process metric in process 
     "opts": [
       "The passed ABC_Author record must be the complete record.",
       "The passed ABC_Author record data must at least contain the primary key value.",
-      "You must pass the following data structure:
-a!entityDataIdentifiers(
-  entity: cons!ABC_DES_AUTHOR,
-  identifiers: pv!author[recordType!SSHAuthor.fields.id]
-)"
+      "You must pass the following data structure:\na!entityDataIdentifiers(\n  entity: cons!ABC_DES_AUTHOR,\n  identifiers: pv!author[recordType!SSHAuthor.fields.id]\n)"
     ],
     "ans": "opcion_b"
   },
@@ -1018,21 +957,9 @@ a!entityDataIdentifiers(
     "tipo": "Radio",
     "q": "You have a Custom Data Type (CDT), ABC_book, with a constant that refers to its data store entity, ABC_DSE_BOOK. You need to write a query filter for all ABC_book items whose title contains “Guide”. Which code snippet accomplishes this goal?",
     "opts": [
-      "a!queryFilter(
-  field: \"title\",
-  operator: \"includes\",
-  value: \"Guide\"
-)",
-      "a!queryFilter(
-  field: \"title\",
-  operator: \"in\",
-  value: \"Guide\"
-)",
-      "a!queryFilter(
-  field: \"recordType!ABCBook.fields.title\",
-  operator: \"=\",
-  value: \"Guide\"
-)"
+      "a!queryFilter(\n  field: \"title\",\n  operator: \"includes\",\n  value: \"Guide\"\n)",
+      "a!queryFilter(\n  field: \"title\",\n  operator: \"in\",\n  value: \"Guide\"\n)",
+      "a!queryFilter(\n  field: \"recordType!ABCBook.fields.title\",\n  operator: \"=\",\n  value: \"Guide\"\n)"
     ],
     "ans": "opcion_a"
   },
@@ -1110,10 +1037,7 @@ a!entityDataIdentifiers(
     "opts": [
       "repeat(length(ri!inputValues), \"ID: \") & ri!inputValues",
       "concat(\"ID:\", fv!item)",
-      "a!foreach(
-  items: ri!inputValues,
-  expression: \"ID: \" & fv!item
-)"
+      "a!foreach(\n  items: ri!inputValues,\n  expression: \"ID: \" & fv!item\n)"
     ],
     "ans": "opcion_c"
   },
@@ -1131,13 +1055,7 @@ a!entityDataIdentifiers(
   {
     "id": 83,
     "tipo": "Radio",
-    "q": "Review the following expression rule: 
-if(
-  len(ri!userComment) > 10,
-  left(ri!userComment, 10) & \"...\",
-  ri!userComment
-).
-What is the expected output if ri!userComment is “0123456789ABC”?",
+    "q": "Review the following expression rule: \nif(\n  len(ri!userComment) > 10,\n  left(ri!userComment, 10) & \"...\",\n  ri!userComment\n).\nWhat is the expected output if ri!userComment is “0123456789ABC”?",
     "opts": [
       "“0123456789ABC”",
       "{“0123456789”,”…\"}",
@@ -1192,15 +1110,7 @@ What is the expected output if ri!userComment is “0123456789ABC”?",
   {
     "id": 88,
     "tipo": "Radio",
-    "q": "Review the following expression rule: 
-if(
-  ri!updatedDate = today(),
-  \"Updated Today\",
-  \"Updated\" & ri!updatedDate
-).
-
-The updatedDate is of type “Date”, and current datetime is 01/01/2023 5:00 PM GMT+00:00. 
-What is the output of this expression if the value of updatedDate was saved as today() one(1) hour ago?",
+    "q": "Review the following expression rule: \nif(\n  ri!updatedDate = today(),\n  \"Updated Today\",\n  \"Updated\" & ri!updatedDate\n).\n\nThe updatedDate is of type “Date”, and current datetime is 01/01/2023 5:00 PM GMT+00:00. \nWhat is the output of this expression if the value of updatedDate was saved as today() one(1) hour ago?",
     "opts": [
       "Updated Today",
       "Updated 01/01/2023",
@@ -1311,14 +1221,7 @@ What is the output of this expression if the value of updatedDate was saved as t
   {
     "id": 108,
     "tipo": "Radio",
-    "q": "Review the following interface definition:
-
-if(
-len(ri!userComment) > 10,
-left(ri!userComment, 10) & \"...\",
-ri!userComment
-)
-What is the expected output if ri!userComment is “0123456789ABC”?",
+    "q": "Review the following interface definition:\n\nif(\nlen(ri!userComment) > 10,\nleft(ri!userComment, 10) & \"...\",\nri!userComment\n)\nWhat is the expected output if ri!userComment is “0123456789ABC”?",
     "opts": [
       "{“0123456789”,”....”}",
       "”0123456789…”",
@@ -1329,11 +1232,7 @@ What is the expected output if ri!userComment is “0123456789ABC”?",
   {
     "id": 109,
     "tipo": "Radio",
-    "q": "You want to calculate the deadline for a review, which is determined by applying a formula that takes the characteristics of the review into account. This formula for calculating review deadline is standard across the organization according to policy.
-
-An Appian object was used to apply calculation on an existing interface 14 months ago.
-
-What should you do to perform the same calculation on a new data collection form?",
+    "q": "You want to calculate the deadline for a review, which is determined by applying a formula that takes the characteristics of the review into account. This formula for calculating review deadline is standard across the organization according to policy.\n\nAn Appian object was used to apply calculation on an existing interface 14 months ago.\n\nWhat should you do to perform the same calculation on a new data collection form?",
     "opts": [
       "Duplicate the existing Appian object and rename it to include the date of the release that will contain the new object this follows the best practice of not reusing objects that are more than one year old",
       "Reuse the existing Appian object to perform the calculation after validating it works properly for your use case. Reusing the object helps to enforce consistency with application of the formula across the application.",
@@ -1355,8 +1254,7 @@ What should you do to perform the same calculation on a new data collection form
   {
     "id": 111,
     "tipo": "Radio",
-    "q": "You are creating a large, complex interface.
-Which statement describes a best practice for strategizing code organization?",
+    "q": "You are creating a large, complex interface.\nWhich statement describes a best practice for strategizing code organization?",
     "opts": [
       "Since the components are related, all code should be centralized in a single interface object. This minimizes the performance cost incurred by Appian calling multiple interface objects.",
       "Create only one interface object per developer assigned to the feature. This balances the performance cost of calling additional interface objects with the need to prevent developers from overwriting each other.",
@@ -1378,34 +1276,11 @@ Which statement describes a best practice for strategizing code organization?",
   {
     "id": 113,
     "tipo": "Radio",
-    "q": "You have a record type, ABC_Author, backed by a database table. You need to retrieve the total number of authors without loading all the data. 
-According to Appian best practices, which code snippet accomplishes this goal in the most efficient way?",
+    "q": "You have a record type, ABC_Author, backed by a database table. You need to retrieve the total number of authors without loading all the data. \nAccording to Appian best practices, which code snippet accomplishes this goal in the most efficient way?",
     "opts": [
-      "a!queryRecordType(
-  recordType: recordType!ABCAuthor,
-  paginInfo: a!paginInfo(startIndex: 1, batchsize: 1),
-  fecthTotalCount: true
-)",
-      "a!queryRecordType(
-  recordType: recordType!ABCAuthor,
-  fields: { recordType!ABCAuthor.fields.id },
-  paginInfo: a!paginInfo(startIndex: 1, batchsize: 1)
-).data",
-      "a!queryRecordType(
-  recordType: recordType!ABCAuthor,
-  fields: {
-    a!aggregationFields(
-      measures: {
-        a!measures(
-          field: recordType!ABCAuthor.fields.id,
-          function: \"COUNT\",
-          alias: \"count\"
-        )
-      }
-    )
-  },
-  paginInfo: a!paginInfo(startIndex: 1, batchsize: 1)
-)"
+      "a!queryRecordType(\n  recordType: recordType!ABCAuthor,\n  paginInfo: a!paginInfo(startIndex: 1, batchsize: 1),\n  fecthTotalCount: true\n)",
+      "a!queryRecordType(\n  recordType: recordType!ABCAuthor,\n  fields: { recordType!ABCAuthor.fields.id },\n  paginInfo: a!paginInfo(startIndex: 1, batchsize: 1)\n).data",
+      "a!queryRecordType(\n  recordType: recordType!ABCAuthor,\n  fields: {\n    a!aggregationFields(\n      measures: {\n        a!measures(\n          field: recordType!ABCAuthor.fields.id,\n          function: \"COUNT\",\n          alias: \"count\"\n        )\n      }\n    )\n  },\n  paginInfo: a!paginInfo(startIndex: 1, batchsize: 1)\n)"
     ],
     "ans": "opcion_a"
   },
@@ -1415,22 +1290,15 @@ According to Appian best practices, which code snippet accomplishes this goal in
     "q": "Which code snippet calls the interface APP_RecordDashboard while following best practices for passing in values for \"recordId\" and \"firstName\"?",
     "opts": [
       "rule!APP_RecordDashboard(1,\"Kyle\")",
-      "rule!APP_RecordDashboard(
-  recordId >> 1, 
-  firstName >> \"Kyle\"
-)",
-      "rule!APP_RecordDashboard(
-  recordId: 1, 
-  firstName: \"Kyle\"
-)"
+      "rule!APP_RecordDashboard(\n  recordId >> 1, \n  firstName >> \"Kyle\"\n)",
+      "rule!APP_RecordDashboard(\n  recordId: 1, \n  firstName: \"Kyle\"\n)"
     ],
     "ans": "opcion_c"
   },
   {
     "id": 115,
     "tipo": "Radio",
-    "q": "You configured a Custom Data Type (CDT), ACME_video. You need to set up a node in your process model to write a new video as a row in the CDT's corresponding database table. 
-Which set of inputs must you configure on your Write to Data Store smart service note?",
+    "q": "You configured a Custom Data Type (CDT), ACME_video. You need to set up a node in your process model to write a new video as a row in the CDT's corresponding database table. \nWhich set of inputs must you configure on your Write to Data Store smart service note?",
     "opts": [
       "The data store and an input of type ACME_video.",
       "The data store entity and an input of type ACME_video.",
@@ -1452,9 +1320,7 @@ Which set of inputs must you configure on your Write to Data Store smart service
   {
     "id": 117,
     "tipo": "Checkbox",
-    "q": "You created a process model. 
-While testing, the process consumes at least 2000 AMU of process memory for each instance.
-What are four ways to reduce the overall memory footprint of your process instances? (Choose four.)",
+    "q": "You created a process model. \nWhile testing, the process consumes at least 2000 AMU of process memory for each instance.\nWhat are four ways to reduce the overall memory footprint of your process instances? (Choose four.)",
     "opts": [
       "Compress text into a .ZIP file before storing them in process variables.",
       "Reduce your process’ delete and archival interval under Data Management > Automatic Process Clean-Up.",
@@ -1468,39 +1334,18 @@ What are four ways to reduce the overall memory footprint of your process instan
   {
     "id": 118,
     "tipo": "Radio",
-    "q": "You have a Custom Data Type (CDT), ABC_book. This CDT is backed by a database table, abc_book, with data store entity, ABC_book. There is also a constant that refers to this data store entity, ABC_DSE_BOOK. 
-
-You need to write code to pull back entries from the abc_book table as CDT objects. You only want 10 entries, but you need to know the total number of entries in the table.
-
-Which code snippet accomplishes this goal?",
+    "q": "You have a Custom Data Type (CDT), ABC_book. This CDT is backed by a database table, abc_book, with data store entity, ABC_book. There is also a constant that refers to this data store entity, ABC_DSE_BOOK. \n\nYou need to write code to pull back entries from the abc_book table as CDT objects. You only want 10 entries, but you need to know the total number of entries in the table.\n\nWhich code snippet accomplishes this goal?",
     "opts": [
-      "a!queryEntity(
-  entity: cons!ABC_DES_BOOK,
-  query: a!query(
-    paginInfo: a!paginInfo(startIndex: 1, batchSize: - 1)
-  )
-)",
-      "a!queryEntity(
-  entity: cons!ABC_DES_BOOK,
-  paginInfo: a!paginInfo(startIndex: 1, batchSize: 10),
-  fetchTotalCount: false
-)",
-      "a!queryEntity(
-  entity: cons!ABC_DES_BOOK,
-  query: a!query(
-    paginInfo: a!paginInfo(startIndex: 1, batchSize: 10)
-  ),
-  fetchTotalCount: true
-)"
+      "a!queryEntity(\n  entity: cons!ABC_DES_BOOK,\n  query: a!query(\n    paginInfo: a!paginInfo(startIndex: 1, batchSize: - 1)\n  )\n)",
+      "a!queryEntity(\n  entity: cons!ABC_DES_BOOK,\n  paginInfo: a!paginInfo(startIndex: 1, batchSize: 10),\n  fetchTotalCount: false\n)",
+      "a!queryEntity(\n  entity: cons!ABC_DES_BOOK,\n  query: a!query(\n    paginInfo: a!paginInfo(startIndex: 1, batchSize: 10)\n  ),\n  fetchTotalCount: true\n)"
     ],
     "ans": "opcion_c"
   },
   {
     "id": 119,
     "tipo": "Radio",
-    "q": "You need to quickly view the structure of an application, its packages, and supporting documentation.
-
-Which Appian Designer view should you use?",
+    "q": "You need to quickly view the structure of an application, its packages, and supporting documentation.\n\nWhich Appian Designer view should you use?",
     "opts": [
       "Deploy",
       "Monitor",
@@ -1511,8 +1356,7 @@ Which Appian Designer view should you use?",
   {
     "id": 120,
     "tipo": "Radio",
-    "q": "You need to start a process using an email trigger.
-How should you configure this process model using the Process Model Properties dialog?",
+    "q": "You need to start a process using an email trigger.\nHow should you configure this process model using the Process Model Properties dialog?",
     "opts": [
       "Go to File > Properties. Set the proper Process Display Name.",
       "Go to File > Properties. Select the Public Events checkbox to allow anyone to fire triggers.",
@@ -1630,8 +1474,7 @@ How should you configure this process model using the Process Model Properties d
   {
     "id": 132,
     "tipo": "Radio",
-    "q": "You configured a Custom Data Type (CDT), ACME_video. You need to set up a node in your process model to write a new video as a row in the CDT’s corresponding database table.
-Which set of inputs must you configure on your Write to Data Store smart service node?",
+    "q": "You configured a Custom Data Type (CDT), ACME_video. You need to set up a node in your process model to write a new video as a row in the CDT’s corresponding database table.\nWhich set of inputs must you configure on your Write to Data Store smart service node?",
     "opts": [
       "The data store entity and an input of type ACME_video.",
       "The data store and an input of type ACME_video.",
@@ -1642,8 +1485,7 @@ Which set of inputs must you configure on your Write to Data Store smart service
   {
     "id": 133,
     "tipo": "Radio",
-    "q": "You need to pass data into a process from other parts of your Appian application.
-Which configuration is required in your process model?",
+    "q": "You need to pass data into a process from other parts of your Appian application.\nWhich configuration is required in your process model?",
     "opts": [
       "Create process variables on the Data Management tab of Process Model Properties.",
       "Toggle the Parameter field to “True” on the configuration of a process variable.",
@@ -1654,11 +1496,7 @@ Which configuration is required in your process model?",
   {
     "id": 134,
     "tipo": "Radio",
-    "q": "You want to calculate the deadline for a review, which is determined by applying a formula that takes the characteristics of the review into account. This formula for calculating review deadline is standard across the organization according to policy.
-
-An Appian object was used to apply calculation on an existing interface 14 months ago.
-
-What should you do to perform the same calculation on a new data collection form?",
+    "q": "You want to calculate the deadline for a review, which is determined by applying a formula that takes the characteristics of the review into account. This formula for calculating review deadline is standard across the organization according to policy.\n\nAn Appian object was used to apply calculation on an existing interface 14 months ago.\n\nWhat should you do to perform the same calculation on a new data collection form?",
     "opts": [
       "Duplicate the existing Appian object and rename it to include the date of the release that will contain the new object this follows the best practice of not reusing objects that are more than one year old",
       "Reuse the existing Appian object to perform the calculation after validating it works properly for your use case. Reusing the object helps to enforce consistency with application of the formula across the application.",
@@ -1731,8 +1569,7 @@ What should you do to perform the same calculation on a new data collection form
   {
     "id": 140,
     "tipo": "Radio",
-    "q": "You need to build an expression that takes in a list of values and prefixes the values with “ID: “.
-What is a valid definition to the expression?",
+    "q": "You need to build an expression that takes in a list of values and prefixes the values with “ID: “.\nWhat is a valid definition to the expression?",
     "opts": [
       "a!foreach( items: ri!inputValues, expression: “ID: “ & fv!item )",
       "repeat(length(ri!inputValues), “ID: “) & fv!item",
@@ -1754,8 +1591,7 @@ What is a valid definition to the expression?",
   {
     "id": 142,
     "tipo": "Radio",
-    "q": "wherecontains (Maria, {Maria, Lucia, Pepe}))
-What is the expected output?",
+    "q": "wherecontains (Maria, {Maria, Lucia, Pepe}))\nWhat is the expected output?",
     "opts": [
       "0",
       "Maria",
@@ -1766,8 +1602,7 @@ What is the expected output?",
   {
     "id": 143,
     "tipo": "Radio",
-    "q": "You need to be able to define record type relationships.
-What is a required prerequisite in Appian?",
+    "q": "You need to be able to define record type relationships.\nWhat is a required prerequisite in Appian?",
     "opts": [
       "The record types must have data sync enabled.",
       "The record types must be on a virtualized data source.",
@@ -1778,8 +1613,7 @@ What is a required prerequisite in Appian?",
   {
     "id": 144,
     "tipo": "Radio",
-    "q": "You created a user interface that has a text field. After you type into the text field, you notice the text disappears when you click out of the text field.
-What could be the issue?",
+    "q": "You created a user interface that has a text field. After you type into the text field, you notice the text disappears when you click out of the text field.\nWhat could be the issue?",
     "opts": [
       "The “readOnly” parameter is set to “True”.",
       "The “refrechAfter” parameter is incorrectly set.",
@@ -1801,8 +1635,7 @@ What could be the issue?",
   {
     "id": 147,
     "tipo": "Radio",
-    "q": "You have a record action that should only be visible to certain users under conditions specified by an expression.
-How should you configure this?",
+    "q": "You have a record action that should only be visible to certain users under conditions specified by an expression.\nHow should you configure this?",
     "opts": [
       "Set security on the process model.",
       "Set security on the record action.",
@@ -1813,8 +1646,7 @@ How should you configure this?",
   {
     "id": 148,
     "tipo": "Flechas",
-    "q": "Match each scenario to the correct relationship type in your data model design.
-Note: Each relationship type will be used once. To change your responses,  you may deselect your response by clicking the blank space at the top of the selection list.",
+    "q": "Match each scenario to the correct relationship type in your data model design.\nNote: Each relationship type will be used once. To change your responses,  you may deselect your response by clicking the blank space at the top of the selection list.",
     "lefts": [
       "You have an order with order items",
       "You have many employees on multiple projects",
@@ -1862,9 +1694,7 @@ Note: Each relationship type will be used once. To change your responses,  you m
   {
     "id": 152,
     "tipo": "Flechas",
-    "q": "You need to implement a new column on an existing database table. This table, its a Custom Data Types(CDT), and data store entity is use by an Appian application,
-How should you implement this change?
-Note: To answer, move all steps from the Options list to the answer List area and arrange them in the correct order.",
+    "q": "You need to implement a new column on an existing database table. This table, its a Custom Data Types(CDT), and data store entity is use by an Appian application,\nHow should you implement this change?\nNote: To answer, move all steps from the Options list to the answer List area and arrange them in the correct order.",
     "lefts": [
       "Update database table",
       "Verify data store",
@@ -1881,9 +1711,7 @@ Note: To answer, move all steps from the Options list to the answer List area an
   {
     "id": 153,
     "tipo": "Radio",
-    "q": "Your customer wants to change the name of a field of an existing Custom Data Type (CDT) to match a renamed database field.
-The CDT is backed by a database entity, whose data store has the Automatically Update Database Schema option disabled. The old column name was BIRTHDATE and the new column name is DATE_OF_BIRTH.
-How should you proceed?",
+    "q": "Your customer wants to change the name of a field of an existing Custom Data Type (CDT) to match a renamed database field.\nThe CDT is backed by a database entity, whose data store has the Automatically Update Database Schema option disabled. The old column name was BIRTHDATE and the new column name is DATE_OF_BIRTH.\nHow should you proceed?",
     "opts": [
       "Download the CDT as XSD, make the appropriate changes, and re-upload the XSD. Verify and publish the data store.",
       "Rename the field in the record type in Appian to automatically update the CDT field.",
@@ -1894,14 +1722,7 @@ How should you proceed?",
   {
     "id": 154,
     "tipo": "Radio",
-    "q": "Review the following interface definition:
-
-if( 
-     ri!userComment > 10,
-     left(ri!userComment, 10) & \"...\",
-     ri!userComment
-)
-What is the expected output if ri!userComment is “0123456789ABC”?",
+    "q": "Review the following interface definition:\n\nif( \n     ri!userComment > 10,\n     left(ri!userComment, 10) & \"...\",\n     ri!userComment\n)\nWhat is the expected output if ri!userComment is “0123456789ABC”?",
     "opts": [
       "”0123456789ABC”",
       "{“0123456789”,”....”}",
@@ -1912,10 +1733,7 @@ What is the expected output if ri!userComment is “0123456789ABC”?",
   {
     "id": 155,
     "tipo": "Radio",
-    "q": "You created and published a new process model.
-The process model has a start form with two synchronous subprocesses with 40 and 66 nodes each. All nodes are chained from the start node through the subprocesses to the end node. After the tasks and subprocesses, there is a second User Input Task in which the user can confirm the entries and add a comment.
-When testing as a normal Acme business user, you see that the confirmation screen is not shown to you.
-What might be the reason for this behavior?",
+    "q": "You created and published a new process model.\nThe process model has a start form with two synchronous subprocesses with 40 and 66 nodes each. All nodes are chained from the start node through the subprocesses to the end node. After the tasks and subprocesses, there is a second User Input Task in which the user can confirm the entries and add a comment.\nWhen testing as a normal Acme business user, you see that the confirmation screen is not shown to you.\nWhat might be the reason for this behavior?",
     "opts": [
       "The maximum number of activity chained nodes is exceeded and breaks.",
       "The second User Input Task is assigned to the Acme business user group.",
@@ -1926,9 +1744,7 @@ What might be the reason for this behavior?",
   {
     "id": 157,
     "tipo": "Radio",
-    "q": "A customer wants to display a small toolbar with three icons, a “sad face”, a “face with neutral expression”, and a “happy face” on the bottom of every page in their application.
-Users will be instructed to use the icon that best expresses their current experience using the application. This will allow the customer to collect valuable data about users.
-Which object type should be called from each page to implement this feature?",
+    "q": "A customer wants to display a small toolbar with three icons, a “sad face”, a “face with neutral expression”, and a “happy face” on the bottom of every page in their application.\nUsers will be instructed to use the icon that best expresses their current experience using the application. This will allow the customer to collect valuable data about users.\nWhich object type should be called from each page to implement this feature?",
     "opts": [
       "An interface, because the component must render user interface elements",
       "An expression rule, because the component captures expressions of user sentiment for analysis.",
@@ -1939,9 +1755,7 @@ Which object type should be called from each page to implement this feature?",
   {
     "id": 158,
     "tipo": "Radio",
-    "q": "You are developing an expression rule. You need to find information on employing an Appian function that you have not used before.
-
-For more information on the Appian function, what should you do first?",
+    "q": "You are developing an expression rule. You need to find information on employing an Appian function that you have not used before.\n\nFor more information on the Appian function, what should you do first?",
     "opts": [
       "Look up the function in the Appian Documentation.",
       "Search the Appian Knowledge Base Articles.",
@@ -1980,15 +1794,7 @@ For more information on the Appian function, what should you do first?",
   {
     "id": 161,
     "tipo": "Radio",
-    "q": "Review the following expression rule:
-if(
-   local!hoy = today(),
-   “Updated today”,
-   “Updated “ & local!hoy
-)
-The updatedDate is of type “Date”, and current datetime is 01/01/2023 5:00 PM GMT+00:00.
-
-What is the output of this expression if the value of updatedDate was saved as   today() one hour ago?",
+    "q": "Review the following expression rule:\nif(\n   local!hoy = today(),\n   “Updated today”,\n   “Updated “ & local!hoy\n)\nThe updatedDate is of type “Date”, and current datetime is 01/01/2023 5:00 PM GMT+00:00.\n\nWhat is the output of this expression if the value of updatedDate was saved as   today() one hour ago?",
     "opts": [
       "Updated 01/01/2023 4:00 PM GMT+00:00",
       "Updated today",
@@ -2010,8 +1816,7 @@ What is the output of this expression if the value of updatedDate was saved as  
   {
     "id": 164,
     "tipo": "Radio",
-    "q": "You are troubleshooting an error on an interface.
-How should you begin your investigation?",
+    "q": "You are troubleshooting an error on an interface.\nHow should you begin your investigation?",
     "opts": [
       "Use the a!finderror() function in the expression mode",
       "Look for the error message in a large banner across the top of the screen",
@@ -2022,12 +1827,7 @@ How should you begin your investigation?",
   {
     "id": 165,
     "tipo": "Radio",
-    "q": "You have to allow users to work with a record type object that uses a database table from a data store as its source.
-
-- User A needs to be able to delete the record type.
-- User B needs to be able to view the record list and record view
-
-What should you do?",
+    "q": "You have to allow users to work with a record type object that uses a database table from a data store as its source.\n\n- User A needs to be able to delete the record type.\n- User B needs to be able to view the record list and record view\n\nWhat should you do?",
     "opts": [
       "Add User A to a group with Editor permission on the record type. Add User B to a group with Viewer permission on the data store.",
       "Add User A to a group with Administrator permission on the record type. Add User B to a group with Initiator permission on the data store.",
@@ -2038,9 +1838,7 @@ What should you do?",
   {
     "id": 166,
     "tipo": "Radio",
-    "q": "You are working on a process model “VIM Update Vehicle”.
-You want to call another process “VIM Get Service Date” that accepts pv!vehicleId as a process parameter and sets a value for pv!serviceDate. The next node in VIM Update Vehicle depends on the value of pv!serviceDate.
-Which node should you use to execute “VIM Get Service Date” from  VIM Update Vehicle?",
+    "q": "You are working on a process model “VIM Update Vehicle”.\nYou want to call another process “VIM Get Service Date” that accepts pv!vehicleId as a process parameter and sets a value for pv!serviceDate. The next node in VIM Update Vehicle depends on the value of pv!serviceDate.\nWhich node should you use to execute “VIM Get Service Date” from  VIM Update Vehicle?",
     "opts": [
       "Asynchronous subprocess with activity chaining",
       "Start Process smart service",
@@ -2051,8 +1849,7 @@ Which node should you use to execute “VIM Get Service Date” from  VIM Update
   {
     "id": 167,
     "tipo": "Radio",
-    "q": "An interface references an expression rule.
-What are the relationships between these objects?",
+    "q": "An interface references an expression rule.\nWhat are the relationships between these objects?",
     "opts": [
       "Dependents and Reliants",
       "Dependents and Precedents",
@@ -2063,10 +1860,7 @@ What are the relationships between these objects?",
   {
     "id": 168,
     "tipo": "Radio",
-    "q": "You are creating a form used to order a pizza. You use a radio button component for the selection.
-The pizza selection labels include a list of toppings. You do not want the selection labels to be truncated.
-
-Which layout should you choose?",
+    "q": "You are creating a form used to order a pizza. You use a radio button component for the selection.\nThe pizza selection labels include a list of toppings. You do not want the selection labels to be truncated.\n\nWhich layout should you choose?",
     "opts": [
       "Stacked",
       "Compact",
@@ -2077,11 +1871,7 @@ Which layout should you choose?",
   {
     "id": 169,
     "tipo": "Radio",
-    "q": "In a expression you see the following two code snippets A and B
-   A if(local!number > 10, true, false)
-   B local!number > 10
-
-Do the two code snippets return the same result?",
+    "q": "In a expression you see the following two code snippets A and B\n   A if(local!number > 10, true, false)\n   B local!number > 10\n\nDo the two code snippets return the same result?",
     "opts": [
       "Yes, both code snippets return the exact same Boolean value.",
       "No, A returns the Boolean values TRUE or FALSE, while B returns the strings “true” or “false”.",
@@ -2092,8 +1882,7 @@ Do the two code snippets return the same result?",
   {
     "id": 170,
     "tipo": "Checkbox",
-    "q": "You are creating a new application with the prefix ACM.
-Which four default folders are created by Appian when you select “Generate groups and folders to secure and organize objects”?",
+    "q": "You are creating a new application with the prefix ACM.\nWhich four default folders are created by Appian when you select “Generate groups and folders to secure and organize objects”?",
     "opts": [
       "ACM Users",
       "ACM Application Documentation",
@@ -2106,8 +1895,7 @@ Which four default folders are created by Appian when you select “Generate gro
   {
     "id": 171,
     "tipo": "Radio",
-    "q": "You created an expression rule that was deployed to production on January 12, 2022.
- The object has form type\" as a rule input, as well as several other rule inputs for  characteristics describing the logged in user. Given values for these inputs, the rule  returns a set of form instructions for the specified type of form as applicable to the logged    in user. What is the most important action to take with regards to the object description?",
+    "q": "You created an expression rule that was deployed to production on January 12, 2022.\n The object has form type\" as a rule input, as well as several other rule inputs for  characteristics describing the logged in user. Given values for these inputs, the rule  returns a set of form instructions for the specified type of form as applicable to the logged    in user. What is the most important action to take with regards to the object description?",
     "opts": [
       "Set an object description that includes any notes you may need if you were to become responsible for providing Production Support on that area of the application in the future. You should also include \"BP-1/12/2022-Created\" somewhere in the description.",
       "Save a rule input of type \"text\" for the object called \"objectDescription\", and set a text value that generally describes the object such that other developers could quickly gain understanding of the object's purpose.",
@@ -2131,9 +1919,7 @@ Which four default folders are created by Appian when you select “Generate gro
   {
     "id": 173,
     "tipo": "Radio",
-    "q": "You are configuring a Related Action for an entity-backend record type.
-
-What is the proper domain prefix to reference the record data that will be passed into the Process Model as context for the Record Action?",
+    "q": "You are configuring a Related Action for an entity-backend record type.\n\nWhat is the proper domain prefix to reference the record data that will be passed into the Process Model as context for the Record Action?",
     "opts": [
       "rv!",
       "pv!",
@@ -2144,9 +1930,7 @@ What is the proper domain prefix to reference the record data that will be passe
   {
     "id": 174,
     "tipo": "Radio",
-    "q": "You built a grid with the data source as a query entity.
-You want to add a search box to the grid using Appian’s out-of-the-box functionality. You set the parameter of showSearchBox to “True”, but the search box  is still not appearing.
-Why is the search box NOT appearing?",
+    "q": "You built a grid with the data source as a query entity.\nYou want to add a search box to the grid using Appian’s out-of-the-box functionality. You set the parameter of showSearchBox to “True”, but the search box  is still not appearing.\nWhy is the search box NOT appearing?",
     "opts": [
       "The showSearchBox parameter only applies when a record type is used as the source in the data.",
       "The search box only appears when data is populated in the grid.",
@@ -2179,8 +1963,7 @@ Why is the search box NOT appearing?",
   {
     "id": 178,
     "tipo": "Radio",
-    "q": "You need to pass data into a process from other parts of your Appian application. 
-Which configuration is required in your process model?",
+    "q": "You need to pass data into a process from other parts of your Appian application. \nWhich configuration is required in your process model?",
     "opts": [
       "Toggle the Parameter field to \"True\" on the configuration of a process variable.",
       "Create process variables on the Data Management tab of Process Model Properties.",
@@ -2219,11 +2002,7 @@ Which configuration is required in your process model?",
   {
     "id": 181,
     "tipo": "Radio",
-    "q": "Review the following code snippet:
-displayvalue(1, {0, 1, 2}, {\"Low\", \"Medium\", \"High\"), \"Unknown\")
-
-The definition of displayvalue is: Tries to match a value in a given array with a value at the same index in a replacement array and returns either the value at the same index or a default value if the value is not found. 
-What does this code snippet return?",
+    "q": "Review the following code snippet:\ndisplayvalue(1, {0, 1, 2}, {\"Low\", \"Medium\", \"High\"), \"Unknown\")\n\nThe definition of displayvalue is: Tries to match a value in a given array with a value at the same index in a replacement array and returns either the value at the same index or a default value if the value is not found. \nWhat does this code snippet return?",
     "opts": [
       "Low",
       "Medium",
@@ -2245,10 +2024,7 @@ What does this code snippet return?",
   {
     "id": 183,
     "tipo": "Flechas",
-    "q": "local!groupA: { 6, 8, 10, 12 },
-local!groupB: { 6, 3, 9, 12 }
-
-Correct Answer:",
+    "q": "local!groupA: { 6, 8, 10, 12 },\nlocal!groupB: { 6, 3, 9, 12 }\n\nCorrect Answer:",
     "lefts": [
       "difference(local!groupA, local!groupB)",
       "union(local!groupA, local!groupB)",
@@ -2265,34 +2041,16 @@ Correct Answer:",
     "tipo": "Radio",
     "q": "You are running a process instance and an error occurs on an unattended node. What happens to your process when this error occurs?",
     "opts": [
-      "- The process is not paused.
-- Parallel path in the process continue to proceed. 
-- An alert is sent to the appropiate recipients (usually admins).
-- These nodes are not included in the num_problem_tasks proccess metric in process reports.",
-      "- The process is paused.
-- Parallel path in the process are stopped. 
-- No alerts are sent.
-- These nodes are included in the num_problem_tasks proccess metric in process reports.",
-      "- The process is paused.
-- Parallel path in the process are stopped. 
-- An alert is sent to the process initiator.
-- These nodes are included in the num_problem_tasks proccess metric in process reports."
+      "- The process is not paused.\n- Parallel path in the process continue to proceed. \n- An alert is sent to the appropiate recipients (usually admins).\n- These nodes are not included in the num_problem_tasks proccess metric in process reports.",
+      "- The process is paused.\n- Parallel path in the process are stopped. \n- No alerts are sent.\n- These nodes are included in the num_problem_tasks proccess metric in process reports.",
+      "- The process is paused.\n- Parallel path in the process are stopped. \n- An alert is sent to the process initiator.\n- These nodes are included in the num_problem_tasks proccess metric in process reports."
     ],
     "ans": "opcion_a"
   },
   {
     "id": 185,
     "tipo": "Radio",
-    "q": "You need to create a record type of only active Products using an existing database table: PRODUCT.
-ID (INT(11))
-NAME (VARCHAR(1000))
-IS_ACTIVE (BIT)
-CREATED_BY (VARCHAR(255))
-CREATED_ON (TIMESTAMP)
-MODIFIED_BY (VARCHAR(255))
-MODIFIED_ON (TIMESTAMP)
-
-What is a valid way to create this record type?",
+    "q": "You need to create a record type of only active Products using an existing database table: PRODUCT.\nID (INT(11))\nNAME (VARCHAR(1000))\nIS_ACTIVE (BIT)\nCREATED_BY (VARCHAR(255))\nCREATED_ON (TIMESTAMP)\nMODIFIED_BY (VARCHAR(255))\nMODIFIED_ON (TIMESTAMP)\n\nWhat is a valid way to create this record type?",
     "opts": [
       "Create a record type with data sync enabled using the PRODUCT table, and apply a source filter on IS_ACTIVE to filter out inactive products.",
       "Create a record type with data sync enabled using the PRODUCT table, and create a user filter using IS_ACTIVE",
@@ -2338,9 +2096,7 @@ What is a valid way to create this record type?",
   {
     "id": 193,
     "tipo": "Radio",
-    "q": "A customer wants to display a small toolbar with three icons - a \"sad face,\" a \"face with neutral expression,\" and a \"happy face\" - on the bottom of every page in their application.
-Users will be instructed to use the icon that best expresses their current experience using the application. This will allow the customer to collect valuable data about users.
-Which object type should be called from each page to implement this feature?",
+    "q": "A customer wants to display a small toolbar with three icons - a \"sad face,\" a \"face with neutral expression,\" and a \"happy face\" - on the bottom of every page in their application.\nUsers will be instructed to use the icon that best expresses their current experience using the application. This will allow the customer to collect valuable data about users.\nWhich object type should be called from each page to implement this feature?",
     "opts": [
       "An interface, because the component must render user interface elements.",
       "An expression rule, because the component captures expressions of user sentiment for analysis",
@@ -2351,8 +2107,7 @@ Which object type should be called from each page to implement this feature?",
   {
     "id": 194,
     "tipo": "Checkbox",
-    "q": "You select the \"Generate groups and folders to secure and organize objects\" option while creating a new application, Acme, with the prefix ACM.
-By default, which two groups are generated by Appian? (Choose two.)",
+    "q": "You select the \"Generate groups and folders to secure and organize objects\" option while creating a new application, Acme, with the prefix ACM.\nBy default, which two groups are generated by Appian? (Choose two.)",
     "opts": [
       "ACM Administrators",
       "ACM Designers",
@@ -2364,8 +2119,7 @@ By default, which two groups are generated by Appian? (Choose two.)",
   {
     "id": 195,
     "tipo": "Radio",
-    "q": "You need to remove an unused field from an existing record type Product, which has data sync enabled and is backed by a database table.
-What should you do?",
+    "q": "You need to remove an unused field from an existing record type Product, which has data sync enabled and is backed by a database table.\nWhat should you do?",
     "opts": [
       "Delete the field from the record type and optionally delete the column from the database table.",
       "Delete the field from the product Custom Data Type (CDT) and perform a full resync of the record type.",
@@ -2376,8 +2130,7 @@ What should you do?",
   {
     "id": 196,
     "tipo": "Radio",
-    "q": "You have a record action that should only be visible to certain users under conditions specified by an expression.
-How should you configure this?",
+    "q": "You have a record action that should only be visible to certain users under conditions specified by an expression.\nHow should you configure this?",
     "opts": [
       "Set security on the process model.",
       "Set permissions directly on the user object.",
@@ -2399,10 +2152,7 @@ How should you configure this?",
   {
     "id": 198,
     "tipo": "Radio",
-    "q": "Review the following expression rule:
-union(ri!fruit, ri!vegetables)
-The rule inputs are configured as text arrays.
-What is the expected output?",
+    "q": "Review the following expression rule:\nunion(ri!fruit, ri!vegetables)\nThe rule inputs are configured as text arrays.\nWhat is the expected output?",
     "opts": [
       "All items in ri!fruit followed by items in ri!vegetables, including duplicate values.",
       "Only items that are in both ri!fruit and ri!vegetables.",
@@ -2413,8 +2163,7 @@ What is the expected output?",
   {
     "id": 199,
     "tipo": "Radio",
-    "q": "You need to pass data into a process from other parts of your Appian application.
-Which configuration is required in your process model?",
+    "q": "You need to pass data into a process from other parts of your Appian application.\nWhich configuration is required in your process model?",
     "opts": [
       "Toggle the Parameter field to \"True\" on the configuration of a process variable.",
       "Create process variables on the Data Management tab of Process Model Properties.",
@@ -2425,8 +2174,7 @@ Which configuration is required in your process model?",
   {
     "id": 200,
     "tipo": "Flechas",
-    "q": "Match each node to the correct description for the node.
-Note: Each description will be used once. To change your responses, you may deselect your response by clicking the blank space at the top of the selection list.",
+    "q": "Match each node to the correct description for the node.\nNote: Each description will be used once. To change your responses, you may deselect your response by clicking the blank space at the top of the selection list.",
     "lefts": [
       "Timer event",
       "XOR Gateway",
@@ -2443,56 +2191,18 @@ Note: Each description will be used once. To change your responses, you may dese
   {
     "id": 201,
     "tipo": "Radio",
-    "q": "You have a record type, ABC_Author, backed by a database table.
-You need to retrieve the total number of authors without loading all the data.
-According to Appian best practices, which code snippet accomplishes this goal in the most efficient way?",
+    "q": "You have a record type, ABC_Author, backed by a database table.\nYou need to retrieve the total number of authors without loading all the data.\nAccording to Appian best practices, which code snippet accomplishes this goal in the most efficient way?",
     "opts": [
-      "a!queryRecordType(
-  recordType: recordType!ABC Author,
-  pagingInfo: a!pagingInfo(
-    startIndex: 1,
-    batchSize: 1,
-  ),
-  fetchTotalCount: true
-)",
-      "a!queryRecordType(
-  recordType: recordType!ABC Author,
-  fields: {
-    a!aggregationFields(
-      measures: {
-        a!measure(
-          field: recordType!ABC Author.fields.id,
-          function: \"COUNT\",
-          alias: \"count\"
-        )
-      }
-    )
-  },
-  pagingInfo: a!pagingInfo(
-    startIndex: 1,
-    batchSize: 1,
-  )
-)",
-      "count(
-  a!queryRecordType(
-    recordType: recordType!ABC Author,
-    fields: {
-      recordType!ABC Author.fields.id
-    },
-    pagingInfo: a!pagingInfo(
-      startIndex: 1,
-      batchSize: 5000,
-    )
-  ).data
-)"
+      "a!queryRecordType(\n  recordType: recordType!ABC Author,\n  pagingInfo: a!pagingInfo(\n    startIndex: 1,\n    batchSize: 1,\n  ),\n  fetchTotalCount: true\n)",
+      "a!queryRecordType(\n  recordType: recordType!ABC Author,\n  fields: {\n    a!aggregationFields(\n      measures: {\n        a!measure(\n          field: recordType!ABC Author.fields.id,\n          function: \"COUNT\",\n          alias: \"count\"\n        )\n      }\n    )\n  },\n  pagingInfo: a!pagingInfo(\n    startIndex: 1,\n    batchSize: 1,\n  )\n)",
+      "count(\n  a!queryRecordType(\n    recordType: recordType!ABC Author,\n    fields: {\n      recordType!ABC Author.fields.id\n    },\n    pagingInfo: a!pagingInfo(\n      startIndex: 1,\n      batchSize: 5000,\n    )\n  ).data\n)"
     ],
     "ans": "opcion_a"
   },
   {
     "id": 202,
     "tipo": "Checkbox",
-    "q": "You are creating a new customer onboarding application. Documents are required from customers for verification and onboarding purposes. You need to store these documents within Appian.
-Which two areas in Appian should you configure? (Choose two.)",
+    "q": "You are creating a new customer onboarding application. Documents are required from customers for verification and onboarding purposes. You need to store these documents within Appian.\nWhich two areas in Appian should you configure? (Choose two.)",
     "opts": [
       "Knowledge Center",
       "Decision Object",
@@ -2515,10 +2225,7 @@ Which two areas in Appian should you configure? (Choose two.)",
   {
     "id": 204,
     "tipo": "Radio",
-    "q": "You created and published a new process model.
-The process model has a start form with two synchronous subprocesses with 40 and 66 nodes each. All nodes are chained from the start node through the subprocesses to the end node. After the tasks and subprocesses, there is a second User Input Task in which the user can confirm the entries and add a comment.
-When testing as a normal Acme business user, you see that the confirmation screen is not shown to you.
-What might be the reason for this behavior?",
+    "q": "You created and published a new process model.\nThe process model has a start form with two synchronous subprocesses with 40 and 66 nodes each. All nodes are chained from the start node through the subprocesses to the end node. After the tasks and subprocesses, there is a second User Input Task in which the user can confirm the entries and add a comment.\nWhen testing as a normal Acme business user, you see that the confirmation screen is not shown to you.\nWhat might be the reason for this behavior?",
     "opts": [
       "The maximum number of activity chained nodes is exceeded and breaks.",
       "The second User Input Task is assigned to the process initiator.",
@@ -2529,9 +2236,7 @@ What might be the reason for this behavior?",
   {
     "id": 205,
     "tipo": "Radio",
-    "q": "Your customer wants to change the name of a field of an existing Custom Data Type (CDT) to match a renamed database field.
-The CDT is backed by a database entity, whose data store has the Automatically Update Database Schema option disabled. The old column name was BIRTHDATE and the new column name is DATE_OF_BIRTH.
-How should you proceed?",
+    "q": "Your customer wants to change the name of a field of an existing Custom Data Type (CDT) to match a renamed database field.\nThe CDT is backed by a database entity, whose data store has the Automatically Update Database Schema option disabled. The old column name was BIRTHDATE and the new column name is DATE_OF_BIRTH.\nHow should you proceed?",
     "opts": [
       "Download the CDT as XSD, make the appropriate changes, and re-upload the XSD. Verify and publish the data store.",
       "Rename the field in the record type in Appian to automatically update the CDT field.",
@@ -2553,8 +2258,7 @@ How should you proceed?",
   {
     "id": 208,
     "tipo": "Flechas",
-    "q": "Match each scenario to the correct relationship type in your data model design.
-Note: Each relationship type will be used once. To change your responses, you may deselect your response by clicking the blank space at the top of the selection list.",
+    "q": "Match each scenario to the correct relationship type in your data model design.\nNote: Each relationship type will be used once. To change your responses, you may deselect your response by clicking the blank space at the top of the selection list.",
     "lefts": [
       "You have a product with basic fields and an additional detailed product description with all the technical details that is regularly updated.",
       "You have many employees on multiple projects.",
@@ -2569,8 +2273,7 @@ Note: Each relationship type will be used once. To change your responses, you ma
   {
     "id": 209,
     "tipo": "Radio",
-    "q": "You are configuring a Related Action for an entity-backed record type.
-What is the proper domain prefix to reference the record data that will be passed into the Process Model as context for the Record Action?",
+    "q": "You are configuring a Related Action for an entity-backed record type.\nWhat is the proper domain prefix to reference the record data that will be passed into the Process Model as context for the Record Action?",
     "opts": [
       "ac!",
       "pv!",
@@ -2581,8 +2284,7 @@ What is the proper domain prefix to reference the record data that will be passe
   {
     "id": 210,
     "tipo": "Flechas",
-    "q": "Match each Appian Design Object name to the most applicable use case.
-Note: Each use case will be used once or not at all. To change your responses, you may deselect your response by clicking the blank space at the top of the selection list.",
+    "q": "Match each Appian Design Object name to the most applicable use case.\nNote: Each use case will be used once or not at all. To change your responses, you may deselect your response by clicking the blank space at the top of the selection list.",
     "lefts": [
       "Custom Data Type (CDT)",
       "Process Model",
@@ -2597,8 +2299,7 @@ Note: Each use case will be used once or not at all. To change your responses, y
   {
     "id": 211,
     "tipo": "Radio",
-    "q": "You are configuring an employee onboarding User Input Task that will be assigned to the human resources group.
-Based on the default behavior fortask assignments, which statement is valid?",
+    "q": "You are configuring an employee onboarding User Input Task that will be assigned to the human resources group.\nBased on the default behavior fortask assignments, which statement is valid?",
     "opts": [
       "Multiple users can accept the task at the same time up until the point that the first user completes it.",
       "For each user in the group, a task is generated and assigned to them to complete.",
@@ -2609,8 +2310,7 @@ Based on the default behavior fortask assignments, which statement is valid?",
   {
     "id": 212,
     "tipo": "Radio",
-    "q": "You are using a local variable in an expression rule to describe the height of an applicant.
-Which statement correctly describes the application of Appian best practices for naming your local variable?",
+    "q": "You are using a local variable in an expression rule to describe the height of an applicant.\nWhich statement correctly describes the application of Appian best practices for naming your local variable?",
     "opts": [
       "local!hoaa - This employs the naming convention of abbreviating \"Height of an applicant\" to minimize both the typing required by developers and the length of code Appian is required to parse.",
       "local!applicantHeight - This employs the naming convention of specifically describing the value contained by the variable.",
@@ -2621,8 +2321,7 @@ Which statement correctly describes the application of Appian best practices for
   {
     "id": 213,
     "tipo": "Radio",
-    "q": "You need to start a process using an email trigger.
-How should you configure this process model using the Process Model Properties dialog?",
+    "q": "You need to start a process using an email trigger.\nHow should you configure this process model using the Process Model Properties dialog?",
     "opts": [
       "Go to File > Properties > Alerts. Configure the Custom Alert settings.",
       "Go to File > Properties. Set the proper Process Display Name.",
@@ -2646,9 +2345,7 @@ How should you configure this process model using the Process Model Properties d
   {
     "id": 215,
     "tipo": "Radio",
-    "q": "You have two record types: ACME_Student and ACME_Class.
-You need to add a many-to-many relationship between these two record types.
-What should you do?",
+    "q": "You have two record types: ACME_Student and ACME_Class.\nYou need to add a many-to-many relationship between these two record types.\nWhat should you do?",
     "opts": [
       "Create a new record type with data sync enabled, then add a one-to-many relationship from each record type (ACME_Student and ACME_Class) to the new mapping record type.",
       "This relationship cannot be modeled using record type relationships.",
@@ -2659,8 +2356,7 @@ What should you do?",
   {
     "id": 216,
     "tipo": "Radio",
-    "q": "You need to add a new attribute to your database-backed synced Acme employee record.
-What should you do?",
+    "q": "You need to add a new attribute to your database-backed synced Acme employee record.\nWhat should you do?",
     "opts": [
       "A. Add the new field manually to the ACME_Employee database table and run a database script to resync the Acme employee record.",
       "In the record data model, you add the new field in the ADD SOURCE FIELDS. Save the field with the Update Table checkbox active.",
@@ -2671,8 +2367,7 @@ What should you do?",
   {
     "id": 217,
     "tipo": "Radio",
-    "q": "You configured a Custom Data Type (CDT), ACME_video. You need to set up a node in your process model to write a new video as a row in the CDT's corresponding database table.
-Which set of inputs must you configure on your Write to Data Store smart service node?",
+    "q": "You configured a Custom Data Type (CDT), ACME_video. You need to set up a node in your process model to write a new video as a row in the CDT's corresponding database table.\nWhich set of inputs must you configure on your Write to Data Store smart service node?",
     "opts": [
       "The data store and an input corresponding to each field of the ACME_video CDT.",
       "The data store entity and an input of type ACME_video.",
@@ -2683,9 +2378,7 @@ Which set of inputs must you configure on your Write to Data Store smart service
   {
     "id": 218,
     "tipo": "Radio",
-    "q": "Review the following code snippet:
-index({\"a\", \"b\", \"c\"}, 1, \"x\")
-Which value is returned?",
+    "q": "Review the following code snippet:\nindex({\"a\", \"b\", \"c\"}, 1, \"x\")\nWhich value is returned?",
     "opts": [
       "a",
       "b",
@@ -2699,15 +2392,9 @@ Which value is returned?",
     "tipo": "Radio",
     "q": "Which set of out-of-the-box features is only available when data sync is enabled on a record type?",
     "opts": [
-      "Generate record actions -
-Define record type object security
-Add custom record fields",
-      "Define record type relationships
-Add custom record fields -
-Configure record-level security",
-      "Define record type relationships
-Add hidden record fields -
-Configure record-level security"
+      "Generate record actions -\nDefine record type object security\nAdd custom record fields",
+      "Define record type relationships\nAdd custom record fields -\nConfigure record-level security",
+      "Define record type relationships\nAdd hidden record fields -\nConfigure record-level security"
     ],
     "ans": "opcion_b"
   },
@@ -2736,11 +2423,7 @@ Configure record-level security"
   {
     "id": 222,
     "tipo": "Radio",
-    "q": "Review the following code snippet:
-displayvalue(1, {0, 1, 2}, {\"Low\", \"Medium\", \"High\"}, \"Unknown\")
-The definition of displayvalue is:
-Tries to match a value in a given array with a value at the same index in a replacement array and returns either the value at the same index or a default value if the value is not found.
-What does this code snippet return?",
+    "q": "Review the following code snippet:\ndisplayvalue(1, {0, 1, 2}, {\"Low\", \"Medium\", \"High\"}, \"Unknown\")\nThe definition of displayvalue is:\nTries to match a value in a given array with a value at the same index in a replacement array and returns either the value at the same index or a default value if the value is not found.\nWhat does this code snippet return?",
     "opts": [
       "Low",
       "Medium",
@@ -2751,9 +2434,7 @@ What does this code snippet return?",
   {
     "id": 223,
     "tipo": "Radio",
-    "q": "You receive a bug ticket that states \"After selecting a value for the drop-down field, the value disappears.\"
-You investigate and notice that when you select the drop-down, the proper choice labels display. When you select an option, the value updates properly in the corresponding rule input.
-What is the issue and how can you fix this bug?",
+    "q": "You receive a bug ticket that states \"After selecting a value for the drop-down field, the value disappears.\"\nYou investigate and notice that when you select the drop-down, the proper choice labels display. When you select an option, the value updates properly in the corresponding rule input.\nWhat is the issue and how can you fix this bug?",
     "opts": [
       "The value parameter is improperly configured on the drop-down component. You need to map the value to the proper rule input or variable.",
       "The user group for the lookup table is incorrect. You need to add the user to the proper group.",
@@ -2764,9 +2445,7 @@ What is the issue and how can you fix this bug?",
   {
     "id": 224,
     "tipo": "Radio",
-    "q": "ACME Automobile uses Appian to manage their vehicle fleet. Vehicle records can have a status of either \"active\" or \"inactive\".
-Users are primarily concerned with active vehicles and want to see only those records by default when viewing the Vehicle records list. However, it is important for users to be able to see the unfiltered list of Vehicle records on demand to address occasional auditing requests from managers.
-Which configuration supports the desired Vehicle record list behavior?",
+    "q": "ACME Automobile uses Appian to manage their vehicle fleet. Vehicle records can have a status of either \"active\" or \"inactive\".\nUsers are primarily concerned with active vehicles and want to see only those records by default when viewing the Vehicle records list. However, it is important for users to be able to see the unfiltered list of Vehicle records on demand to address occasional auditing requests from managers.\nWhich configuration supports the desired Vehicle record list behavior?",
     "opts": [
       "Visibility on the Status column in the Vehicle record list set with conditional logic.",
       "A source filter set to exclude vehicles with status \"inactive\".",
@@ -2777,8 +2456,7 @@ Which configuration supports the desired Vehicle record list behavior?",
   {
     "id": 225,
     "tipo": "Checkbox",
-    "q": "You write an expression that checks the validity of an email address.
-Which three scenarios should you configure as test cases? (Choose three.)",
+    "q": "You write an expression that checks the validity of an email address.\nWhich three scenarios should you configure as test cases? (Choose three.)",
     "opts": [
       "An invalid email address that is missing the @-character: \"john.doeexample.com\".",
       "An invalid email address: null.",
@@ -2790,9 +2468,7 @@ Which three scenarios should you configure as test cases? (Choose three.)",
   {
     "id": 226,
     "tipo": "Radio",
-    "q": "You are creating a new interface object to display a pie chart.
-The data for the chart is stored in a local variable in the parent interface object which references your child interface.
-In terms of performance, what is the most efficient method to access the data required for the pie chart?",
+    "q": "You are creating a new interface object to display a pie chart.\nThe data for the chart is stored in a local variable in the parent interface object which references your child interface.\nIn terms of performance, what is the most efficient method to access the data required for the pie chart?",
     "opts": [
       "Create a rule input on the child interface and pass the local variable data from the parent interface.",
       "Reference the local variable directly from the child Interface using a process report.",
@@ -2825,9 +2501,7 @@ In terms of performance, what is the most efficient method to access the data re
   {
     "id": 229,
     "tipo": "Radio",
-    "q": "You are creating a form used to order a pizza. You use a radio button component for the selection.
-The pizza selection labels include a list of toppings. You do not want the selection labels to be truncated.
-Which layout should you choose?",
+    "q": "You are creating a form used to order a pizza. You use a radio button component for the selection.\nThe pizza selection labels include a list of toppings. You do not want the selection labels to be truncated.\nWhich layout should you choose?",
     "opts": [
       "Compact",
       "Grid",
@@ -2838,8 +2512,7 @@ Which layout should you choose?",
   {
     "id": 230,
     "tipo": "Radio",
-    "q": "A user needs to navigate from a record summary to an external URL.
-Which interface component can be used to support this goal?",
+    "q": "A user needs to navigate from a record summary to an external URL.\nWhich interface component can be used to support this goal?",
     "opts": [
       "Button",
       "Record Link",
@@ -2863,32 +2536,16 @@ Which interface component can be used to support this goal?",
     "tipo": "Radio",
     "q": "Which code snippet calls the interface APP_RecordDashboard while following best practices for passing in values for \"recordId\" and \"firstName\"?",
     "opts": [
-      "rule!APP_RecordDashboard(
-  1,
-  \"Kyle\"
-)",
-      "rule!APP_RecordDashboard(
-  recordId: 1,
-  firstName: \"Kyle\"
-)",
-      "rule!APP_RecordDashboard(
-  recordId >> 1,
-  firstName >> \"Kyle\"
-)"
+      "rule!APP_RecordDashboard(\n  1,\n  \"Kyle\"\n)",
+      "rule!APP_RecordDashboard(\n  recordId: 1,\n  firstName: \"Kyle\"\n)",
+      "rule!APP_RecordDashboard(\n  recordId >> 1,\n  firstName >> \"Kyle\"\n)"
     ],
     "ans": "opcion_b"
   },
   {
     "id": 233,
     "tipo": "Radio",
-    "q": "You are configuring a local variable on an interface to store the date and time that the username field was last modified. The local variables are currently configured as follows:
-
-local!username,
-local!usernameLastModified: a!refreshVariable(
-    value: now()
-)
-
-Which a!refreshVariable configuration should be added so that local!usernameLastModified stores the correct timestamp?",
+    "q": "You are configuring a local variable on an interface to store the date and time that the username field was last modified. The local variables are currently configured as follows:\n\nlocal!username,\nlocal!usernameLastModified: a!refreshVariable(\n    value: now()\n)\n\nWhich a!refreshVariable configuration should be added so that local!usernameLastModified stores the correct timestamp?",
     "opts": [
       "refreshInterval: 0",
       "refreshOnVarChange: local!username",
@@ -2899,12 +2556,7 @@ Which a!refreshVariable configuration should be added so that local!usernameLast
   {
     "id": 235,
     "tipo": "Flechas",
-    "q": "Review the following variables:
-
-local!groupA: {6, 8, 10, 12}
-local!groupB: {3, 6, 9, 12}
-
-Match each expression rule to the expected output.",
+    "q": "Review the following variables:\n\nlocal!groupA: {6, 8, 10, 12}\nlocal!groupB: {3, 6, 9, 12}\n\nMatch each expression rule to the expected output.",
     "lefts": [
       "difference(local!groupA, local!groupB)",
       "union(local!groupA, local!groupB)",
@@ -2930,12 +2582,7 @@ Match each expression rule to the expected output.",
   {
     "id": 237,
     "tipo": "Radio",
-    "q": "You receive the following error message after creating a dropdown field:
-
-A dropdown component has an invalid value for “choiceValues”.
-The choiceLabels and choiceValues arrays must be the same length, but choiceLabels was length 12
-
-What could be the problem?",
+    "q": "You receive the following error message after creating a dropdown field:\n\nA dropdown component has an invalid value for “choiceValues”.\nThe choiceLabels and choiceValues arrays must be the same length, but choiceLabels was length 12\n\nWhat could be the problem?",
     "opts": [
       "The choiceLabels and choiceValues datatypes do not match.",
       "The choiceValues has too few values.",
@@ -2946,9 +2593,7 @@ What could be the problem?",
   {
     "id": 238,
     "tipo": "Radio",
-    "q": "You are working on a process model \"VIM Update Vehicle.\"
-You want to call another process \"VIM Get Service Date\" that accepts pv!vehicleId as a process parameter and sets a value for pv!serviceDate. The next node in VIM Update Vehicle depends on the value of pv!serviceDate.
-Which node should you use to execute \"VIM Get Service Date\" from VIM Update Vehicle?",
+    "q": "You are working on a process model \"VIM Update Vehicle.\"\nYou want to call another process \"VIM Get Service Date\" that accepts pv!vehicleId as a process parameter and sets a value for pv!serviceDate. The next node in VIM Update Vehicle depends on the value of pv!serviceDate.\nWhich node should you use to execute \"VIM Get Service Date\" from VIM Update Vehicle?",
     "opts": [
       "Start Process smart service",
       "Asynchronous subprocess with activity chaining",
@@ -2971,26 +2616,18 @@ Which node should you use to execute \"VIM Get Service Date\" from VIM Update Ve
   {
     "id": 240,
     "tipo": "Radio",
-    "q": "You have two Custom Data Types (CDT): ACME_invoice and ACME_invoiceItem that have a flat relationship.
-The invoice item table has a field that is a foreign key to the invoice table. You are leveraging the database to automatically generate their primary keys.
-How should you structure the process model to add a new invoice and the new invoice items to the system?",
+    "q": "You have two Custom Data Types (CDT): ACME_invoice and ACME_invoiceItem that have a flat relationship.\nThe invoice item table has a field that is a foreign key to the invoice table. You are leveraging the database to automatically generate their primary keys.\nHow should you structure the process model to add a new invoice and the new invoice items to the system?",
     "opts": [
       "1. Write to Multiple Data Store Entities smart service (Writing to the ACME_invoiceItem table and ACME_invoice table).",
-      "1. Write to Data Store Entity smart service (Writing to the ACME_invoiceItem table).
-2. Script Task to update foreign keys.
-3. Write to Data Store Entity smart service (Writing to the ACME_invoice table).",
-      "1. Write to Data Store Entity smart service (Writing to the ACME_invoice table).
-2. Script Task to update foreign keys.
-3. Write to Data Store Entity smart service (Writing to the ACME_invoiceItem table)."
+      "1. Write to Data Store Entity smart service (Writing to the ACME_invoiceItem table).\n2. Script Task to update foreign keys.\n3. Write to Data Store Entity smart service (Writing to the ACME_invoice table).",
+      "1. Write to Data Store Entity smart service (Writing to the ACME_invoice table).\n2. Script Task to update foreign keys.\n3. Write to Data Store Entity smart service (Writing to the ACME_invoiceItem table)."
     ],
     "ans": "opcion_c"
   },
   {
     "id": 241,
     "tipo": "Radio",
-    "q": "After selecting a record, a user wants to initiate an activity in the context of that selected record.
-You start by creating the process model that implements this activity.
-What should you do next?",
+    "q": "After selecting a record, a user wants to initiate an activity in the context of that selected record.\nYou start by creating the process model that implements this activity.\nWhat should you do next?",
     "opts": [
       "Add the process model as a record list action to that record",
       "Configure a site page as an action to kick off the process model",
@@ -3001,8 +2638,7 @@ What should you do next?",
   {
     "id": 242,
     "tipo": "Radio",
-    "q": "An interface references an expression rule.
-What are the relationships between these objects?",
+    "q": "An interface references an expression rule.\nWhat are the relationships between these objects?",
     "opts": [
       "Dependents and Reliants",
       "Dependents and Precedents",
@@ -3013,8 +2649,7 @@ What are the relationships between these objects?",
   {
     "id": 243,
     "tipo": "Radio",
-    "q": "You need to be able to define record type relationships.
-What is a required prerequisite in Appian?",
+    "q": "You need to be able to define record type relationships.\nWhat is a required prerequisite in Appian?",
     "opts": [
       "The record types must have data sync enabled",
       "The record types must be on a virtualized data source",
@@ -3025,8 +2660,7 @@ What is a required prerequisite in Appian?",
   {
     "id": 244,
     "tipo": "Radio",
-    "q": "You need to create a record type with data sync enabled.
-What are the supported data sources?",
+    "q": "You need to create a record type with data sync enabled.\nWhat are the supported data sources?",
     "opts": [
       "Web Services, Salesforce, Database",
       "Web Services, Process Reports, Database",
@@ -3071,21 +2705,11 @@ What are the supported data sources?",
   {
     "id": 248,
     "tipo": "Radio",
-    "q": "You are running a process instance and an error occurs on an unattended node.
-What happens to your process when this error occurs?",
+    "q": "You are running a process instance and an error occurs on an unattended node.\nWhat happens to your process when this error occurs?",
     "opts": [
-      "• The process is not paused.
-• Parallel paths in the process continue to proceed.
-• An alert is sent to the appropriate recipients (usually admins).
-• These nodes are not included in the num_problem_tasks process metric in process reports.",
-      "• The process is paused.
-• Parallel paths in the process are stopped.
-• No alerts are sent.
-• These nodes are included in the num_problem_tasks process metric in process reports.",
-      "• The process is paused.
-• Parallel paths in the process are stopped.
-• An alert Is sent to the process initiator.
-• These nodes are included in the num_problem_tasks process metric in process reports."
+      "• The process is not paused.\n• Parallel paths in the process continue to proceed.\n• An alert is sent to the appropriate recipients (usually admins).\n• These nodes are not included in the num_problem_tasks process metric in process reports.",
+      "• The process is paused.\n• Parallel paths in the process are stopped.\n• No alerts are sent.\n• These nodes are included in the num_problem_tasks process metric in process reports.",
+      "• The process is paused.\n• Parallel paths in the process are stopped.\n• An alert Is sent to the process initiator.\n• These nodes are included in the num_problem_tasks process metric in process reports."
     ],
     "ans": "opcion_a"
   },
@@ -3103,8 +2727,7 @@ What happens to your process when this error occurs?",
   {
     "id": 250,
     "tipo": "Radio",
-    "q": "You received a support ticket where the user claims that nothing happens when they click the button to complete a task. You confirm that the user is assigned to the task.
-What is a possible reason for this problem?",
+    "q": "You received a support ticket where the user claims that nothing happens when they click the button to complete a task. You confirm that the user is assigned to the task.\nWhat is a possible reason for this problem?",
     "opts": [
       "The user was not in the user group configured for the process model security",
       "The process report that drives the runtime database does not have security set properly",
@@ -3115,8 +2738,7 @@ What is a possible reason for this problem?",
   {
     "id": 251,
     "tipo": "Radio",
-    "q": "You want to add a script task in between two User Input Tasks assigned to the same user.
-What needs to be configured so that the user sees the second form immediately after submitting the first?",
+    "q": "You want to add a script task in between two User Input Tasks assigned to the same user.\nWhat needs to be configured so that the user sees the second form immediately after submitting the first?",
     "opts": [
       "Set all process variables as parameters",
       "Enable activity chaining",
@@ -3138,19 +2760,7 @@ What needs to be configured so that the user sees the second form immediately af
   {
     "id": 253,
     "tipo": "Radio",
-    "q": "You need to create a record type of only active Products using an existing database table: PRODUCT.
-The PRODUCT table consists of the following columns:
-
-• ID(INT(11))
-• NAME (VARCHAR(255))
-• DESCRIPTION (VARCHAR(1000))
-• IS_ACTIVE (BIT)
-• CREATED_BY (VARCHAR(255))
-• CREATED_ON (TIMESTAMP)
-• MODIFIED_BY (VARCHAR(255))
-• MODIFIED_ON (TIMESTAMP)
-
-What is a valid way to create this record type?",
+    "q": "You need to create a record type of only active Products using an existing database table: PRODUCT.\nThe PRODUCT table consists of the following columns:\n\n• ID(INT(11))\n• NAME (VARCHAR(255))\n• DESCRIPTION (VARCHAR(1000))\n• IS_ACTIVE (BIT)\n• CREATED_BY (VARCHAR(255))\n• CREATED_ON (TIMESTAMP)\n• MODIFIED_BY (VARCHAR(255))\n• MODIFIED_ON (TIMESTAMP)\n\nWhat is a valid way to create this record type?",
     "opts": [
       "Create a record type with data sync enabled using the PRODUCT table, and apply a source filter on IS_ACTIVE to filter out inactive products",
       "Create a record type with data sync enabled using the PRODUCT table, and create a user filter using IS_ACTIVE",
@@ -3209,8 +2819,7 @@ What is a valid way to create this record type?",
   {
     "id": 258,
     "tipo": "Radio",
-    "q": "You are building an interface that displays flight departure times. The data must update automatically every minute and without user interaction.
-How should this be configured?",
+    "q": "You are building an interface that displays flight departure times. The data must update automatically every minute and without user interaction.\nHow should this be configured?",
     "opts": [
       "Query the data inside a local variable used to display the departure times. Set the refreshinterval to “1”",
       "Query the data inside a local variable used to display the departure times. Set the refreshAlways to “True”",
@@ -3221,16 +2830,7 @@ How should this be configured?",
   {
     "id": 259,
     "tipo": "Radio",
-    "q": "Review the following expression rule:
-
-if(
-    ri!updatedDate = today(),
-   \"Updated Today\",
-   \"Updated\" & ri!updatedDate
-)
-
-The updatedDate is of type “Date”, and current datetime is 01/01/2023 5:00 PM GMT+00:00.
-What is the output of this expression if the value of updatedDate was saved as today() one(1) hour ago?",
+    "q": "Review the following expression rule:\n\nif(\n    ri!updatedDate = today(),\n   \"Updated Today\",\n   \"Updated\" & ri!updatedDate\n)\n\nThe updatedDate is of type “Date”, and current datetime is 01/01/2023 5:00 PM GMT+00:00.\nWhat is the output of this expression if the value of updatedDate was saved as today() one(1) hour ago?",
     "opts": [
       "Updated Today",
       "Updated 01/01/2023",
@@ -3241,15 +2841,7 @@ What is the output of this expression if the value of updatedDate was saved as t
   {
     "id": 260,
     "tipo": "Radio",
-    "q": "Review the following expression rule:
-
-if (
-     len (ri!userComment) > 10, 
-     left (ri!userComment, 10) & \"...\",
-     ri!userComment
-)
-
-What is the expected output if ri!userComment is “0123456789ABC”?",
+    "q": "Review the following expression rule:\n\nif (\n     len (ri!userComment) > 10, \n     left (ri!userComment, 10) & \"...\",\n     ri!userComment\n)\n\nWhat is the expected output if ri!userComment is “0123456789ABC”?",
     "opts": [
       "{“0123456789”,”…”}",
       "“0123456789…”",
@@ -3282,84 +2874,18 @@ What is the expected output if ri!userComment is “0123456789ABC”?",
   {
     "id": 263,
     "tipo": "Radio",
-    "q": "You have a record type, ABC_Author, backed by a database table.
-You need to retrieve the number of authors for each country.
-Review the following basic query expression:
-
-alQueryRecordType(
-    recordType: recordType!ABC Author,
-    fields: {},
-    pagingInfo: aPagingInfo(
-        startIndex: 1,
-        batchSize: 10,
-        sort: aSortInfo(
-            field: \"count\",
-            ascending: false
-        )
-    )
-)
-
-Which code snippet should be added to the fields parameter?",
+    "q": "You have a record type, ABC_Author, backed by a database table.\nYou need to retrieve the number of authors for each country.\nReview the following basic query expression:\n\nalQueryRecordType(\n    recordType: recordType!ABC Author,\n    fields: {},\n    pagingInfo: aPagingInfo(\n        startIndex: 1,\n        batchSize: 10,\n        sort: aSortInfo(\n            field: \"count\",\n            ascending: false\n        )\n    )\n)\n\nWhich code snippet should be added to the fields parameter?",
     "opts": [
-      "{
-a!aggregationFields(
-    groupings: {
-        a!grouping(
-            field: recordType!ABC Author.fields.country,
-            alias: \"country\"
-        )
-    },
-    measures: {
-        a!measure(
-            field: recordType!ABC Author.fields.id,
-            function: \"COUNT\",
-            alias: \"count\"
-        )
-    }
-)
-}",
-      "{
-a!aggregationFields(
-    groupings: {
-        a!grouping(
-            field: recordType!ABC Author.fields.id,
-            function: \"COUNT\",
-            alias: \"country\"
-        )
-    },
-    measures: {
-        a!measure(
-            field: recordType!ABC Author.fields.country,
-            alias: \"country\"
-        )
-    }
-)
-}",
-      "{
-a!aggregationFields(
-    groupings: {
-        a!grouping(
-            field: recordType!ABC Author.fields.country,
-            alias: \"country\"
-        )
-    },
-    measures: {
-        a!measure(
-            field: recordType!ABC Author.fields.id,
-            function: \"MAX\",
-            alias: \"count\"
-        )
-    }
-)
-}"
+      "{\na!aggregationFields(\n    groupings: {\n        a!grouping(\n            field: recordType!ABC Author.fields.country,\n            alias: \"country\"\n        )\n    },\n    measures: {\n        a!measure(\n            field: recordType!ABC Author.fields.id,\n            function: \"COUNT\",\n            alias: \"count\"\n        )\n    }\n)\n}",
+      "{\na!aggregationFields(\n    groupings: {\n        a!grouping(\n            field: recordType!ABC Author.fields.id,\n            function: \"COUNT\",\n            alias: \"country\"\n        )\n    },\n    measures: {\n        a!measure(\n            field: recordType!ABC Author.fields.country,\n            alias: \"country\"\n        )\n    }\n)\n}",
+      "{\na!aggregationFields(\n    groupings: {\n        a!grouping(\n            field: recordType!ABC Author.fields.country,\n            alias: \"country\"\n        )\n    },\n    measures: {\n        a!measure(\n            field: recordType!ABC Author.fields.id,\n            function: \"MAX\",\n            alias: \"count\"\n        )\n    }\n)\n}"
     ],
     "ans": "opcion_a"
   },
   {
     "id": 264,
     "tipo": "Radio",
-    "q": "You want to grant permission for a group to move a file from an old folder to a new folder.
-Which security configuration should you set for this group?",
+    "q": "You want to grant permission for a group to move a file from an old folder to a new folder.\nWhich security configuration should you set for this group?",
     "opts": [
       "Viewer permission for the process model that will move the document.",
       "Administrator permission for both folders.",
@@ -3370,29 +2896,7 @@ Which security configuration should you set for this group?",
   {
     "id": 265,
     "tipo": "Radio",
-    "q": "Review the following interface definition:
-
-a!columnsLayout(
-    columns: {
-        a!columnLayout(
-            contents: a!localVariables(
-                local!input,
-                a!textField(
-                    label: \"Input\",
-                    value: local!input,
-                    saveInto: local!input
-                )
-            ),
-        ),
-        a!columnLayout(
-            contents: a!textField(
-                label: \"Output\",
-                value: repeat(len(local!input), local!input),
-                readOnly: true
-            )
-        )
-    }
-)",
+    "q": "Review the following interface definition:\n\na!columnsLayout(\n    columns: {\n        a!columnLayout(\n            contents: a!localVariables(\n                local!input,\n                a!textField(\n                    label: \"Input\",\n                    value: local!input,\n                    saveInto: local!input\n                )\n            ),\n        ),\n        a!columnLayout(\n            contents: a!textField(\n                label: \"Output\",\n                value: repeat(len(local!input), local!input),\n                readOnly: true\n            )\n        )\n    }\n)",
     "opts": [
       "localinput needs to be configured with a!refreshVariable()",
       "len() is not a valid function and length() should be used instead",
@@ -3403,30 +2907,18 @@ a!columnsLayout(
   {
     "id": 266,
     "tipo": "Radio",
-    "q": "You want to calculate the deadline for a review, which is determined by applying a formula that takes the characteristics of the review into account. This formula for calculating a review deadline is standard across the organization according to policy.
-
-An Appian object was used to apply the calculation on an existing interface 14 months ago.
-
-What should you do to perform the same calculation on a new data collection form?",
+    "q": "You want to calculate the deadline for a review, which is determined by applying a formula that takes the characteristics of the review into account. This formula for calculating a review deadline is standard across the organization according to policy.\n\nAn Appian object was used to apply the calculation on an existing interface 14 months ago.\n\nWhat should you do to perform the same calculation on a new data collection form?",
     "opts": [
-      "Duplicate the existing Appian object and rename it to include the date of the release that will contain the new object.
-This follows the best practice of not reusing objects that are more than one (1) year old",
-      "Reuse the existing Appian object to perform the calculation after validating it works properly for your use case.
-Reusing the object helps to enforce consistency with application of the formula across the application",
-      "Duplicate the existing Appian object and reuse the same name.
-This follows the best practice of maintaining traceability of object creation to developers while avoiding duplication of code"
+      "Duplicate the existing Appian object and rename it to include the date of the release that will contain the new object.\nThis follows the best practice of not reusing objects that are more than one (1) year old",
+      "Reuse the existing Appian object to perform the calculation after validating it works properly for your use case.\nReusing the object helps to enforce consistency with application of the formula across the application",
+      "Duplicate the existing Appian object and reuse the same name.\nThis follows the best practice of maintaining traceability of object creation to developers while avoiding duplication of code"
     ],
     "ans": "opcion_b"
   },
   {
     "id": 267,
     "tipo": "Radio",
-    "q": "In an expression you see the following two code snippets A and B.
-
-A: if(ri!customerAge > 18, true , false)
-B: ri!customerAge > 18
-
-Do the two code snippets return the same result?",
+    "q": "In an expression you see the following two code snippets A and B.\n\nA: if(ri!customerAge > 18, true , false)\nB: ri!customerAge > 18\n\nDo the two code snippets return the same result?",
     "opts": [
       "No, A returns the text “true” or “false”, while B returns the Boolean values TRUE or FALSE",
       "No, A returns the Boolean values TRUE or FALSE, while B returns the strings “true” or “false”",
@@ -3437,11 +2929,7 @@ Do the two code snippets return the same result?",
   {
     "id": 268,
     "tipo": "Radio",
-    "q": "You are making changes to a record type named Support Case which has an existing related action titled Update Case.
-
-Your customer requests an enhancement to make the update case action easily accessible when viewing the summary of a support case record.
-
-What should you do?",
+    "q": "You are making changes to a record type named Support Case which has an existing related action titled Update Case.\n\nYour customer requests an enhancement to make the update case action easily accessible when viewing the summary of a support case record.\n\nWhat should you do?",
     "opts": [
       "A. Configure the Summary record view and add a shortcut to the Update Case-related action.",
       "B. Set the visibility of the Update Case-related action to the Summary view.",
@@ -3463,11 +2951,7 @@ What should you do?",
   {
     "id": 270,
     "tipo": "Checkbox",
-    "q": "You created a process model.
-
-While testing, the process consumes at least 2000 AMU of process memory for each instance.
-
-What are four ways to reduce the overall memory footprint of your process instances? (Choose four.)",
+    "q": "You created a process model.\n\nWhile testing, the process consumes at least 2000 AMU of process memory for each instance.\n\nWhat are four ways to reduce the overall memory footprint of your process instances? (Choose four.)",
     "opts": [
       "Reduce your process’ delete and archival interval under Data Management > Automatic Process Clean-Up.",
       "Split the process into subprocesses so that only a part of the overall process is active.",
@@ -3481,11 +2965,7 @@ What are four ways to reduce the overall memory footprint of your process instan
   {
     "id": 271,
     "tipo": "Radio",
-    "q": "The “Create Vehicle” process model writes a new vehicle to the database using the Write to Data Store Entity smart service. You provide a null value for the primary key, and the database manages the primary key id as an auto-incremented integer.
-
-You need the value of the primary key for the new vehicle to use later in the process model.
-
-How should you get the value?",
+    "q": "The “Create Vehicle” process model writes a new vehicle to the database using the Write to Data Store Entity smart service. You provide a null value for the primary key, and the database manages the primary key id as an auto-incremented integer.\n\nYou need the value of the primary key for the new vehicle to use later in the process model.\n\nHow should you get the value?",
     "opts": [
       "Reference AC!StoredValues in the Outputs tab of the Write to Data Store Entity node.",
       "Add a script task to query for the most recently updated vehicle using loggedInUser().",
@@ -3496,11 +2976,7 @@ How should you get the value?",
   {
     "id": 272,
     "tipo": "Flechas",
-    "q": "You are starting a process from a process.
-
-Match each use case with the most appropriate method of starting this process.
-
-Note: Each method can be used once or more than once.",
+    "q": "You are starting a process from a process.\n\nMatch each use case with the most appropriate method of starting this process.\n\nNote: Each method can be used once or more than once.",
     "lefts": [
       "Chaining to a User Input Task and using the Results of the Subprocess in the calling process.",
       "Starting Multiple Processes at Once with MNI that need to run on multiple Execution Engines."
@@ -3513,9 +2989,7 @@ Note: Each method can be used once or more than once.",
   {
     "id": 273,
     "tipo": "Radio",
-    "q": "A user wants to view a bulleted list of information on an interface.
-
-Which component should you use?",
+    "q": "A user wants to view a bulleted list of information on an interface.\n\nWhich component should you use?",
     "opts": [
       "paragraphField",
       "textField",
@@ -3526,15 +3000,10 @@ Which component should you use?",
   {
     "id": 274,
     "tipo": "Radio",
-    "q": "You need to build an expression that takes in a list of values and prefixes the values with “ID:”.
-
-What is a valid definition to the expression?",
+    "q": "You need to build an expression that takes in a list of values and prefixes the values with “ID:”.\n\nWhat is a valid definition to the expression?",
     "opts": [
       "repeat(length(ri!inputValues), \"ID: \") & ri!inputValues",
-      "a!forEach(
-  items: ri!inputValues,
-  expression: \"ID: \" & fv!item
-)",
+      "a!forEach(\n  items: ri!inputValues,\n  expression: \"ID: \" & fv!item\n)",
       "concat(\"ID:\", fv!item)"
     ],
     "ans": "opcion_b"
@@ -3553,19 +3022,7 @@ What is a valid definition to the expression?",
   {
     "id": 276,
     "tipo": "Radio",
-    "q": "You configure the following rule:
-
-rule!app_formatDollarAmount(
-  \"USD\",
-  $100,
-  true
-)
-
-While calling this rule in your interface, you receive the following error message:
-
-Interface Definition: Expression evaluation error at function rule!app_formatDollarAmount: Rule 'app_formatDollarAmount' has 4 parameters, but instead passed 3 parameters.
-
-How could you have prevented this error from happening?",
+    "q": "You configure the following rule:\n\nrule!app_formatDollarAmount(\n  \"USD\",\n  $100,\n  true\n)\n\nWhile calling this rule in your interface, you receive the following error message:\n\nInterface Definition: Expression evaluation error at function rule!app_formatDollarAmount: Rule 'app_formatDollarAmount' has 4 parameters, but instead passed 3 parameters.\n\nHow could you have prevented this error from happening?",
     "opts": [
       "Call the rule by using a local variable.",
       "Use the keyword syntax.",
@@ -3576,9 +3033,7 @@ How could you have prevented this error from happening?",
   {
     "id": 277,
     "tipo": "Radio",
-    "q": "You are given a list of VM_Vehicles Custom Data Types (CDT).
-
-Which smart service offers the best performance to write the values to the database?",
+    "q": "You are given a list of VM_Vehicles Custom Data Types (CDT).\n\nWhich smart service offers the best performance to write the values to the database?",
     "opts": [
       "Write to Data Store Entity",
       "Write to Multiple Data Store Entities",
@@ -3589,9 +3044,7 @@ Which smart service offers the best performance to write the values to the datab
   {
     "id": 278,
     "tipo": "Radio",
-    "q": "You need to configure the database to have a one-to-many relationship between ACME_ORDER and ACME_ORDER_ITEM.
-
-What is a valid method for configuring this relationship in the database?",
+    "q": "You need to configure the database to have a one-to-many relationship between ACME_ORDER and ACME_ORDER_ITEM.\n\nWhat is a valid method for configuring this relationship in the database?",
     "opts": [
       "Add a new field “ORDER_ID” on the ACME_ORDER_ITEM table and set the field as a foreign key to the ACME_ORDER entry.",
       "Add a new field “ORDER_ITEM_ID” on the ACME_ORDER table and set the field as a foreign key of the ACME_ORDER_ITEM entry.",
@@ -3602,36 +3055,18 @@ What is a valid method for configuring this relationship in the database?",
   {
     "id": 279,
     "tipo": "Radio",
-    "q": "You have a Custom Data Type (CDT), ABC_book, with a constant that refers to its data store entity, ABC_DSE_BOOK.
-
-You need to write a query filter for all ABC_book items whose title contains “Guide”.
-
-Which code snippet accomplishes this goal?",
+    "q": "You have a Custom Data Type (CDT), ABC_book, with a constant that refers to its data store entity, ABC_DSE_BOOK.\n\nYou need to write a query filter for all ABC_book items whose title contains “Guide”.\n\nWhich code snippet accomplishes this goal?",
     "opts": [
-      "a!queryFilter(
-  field: \"title\",
-  operator: \"in\",
-  value: \"Guide\"
-)",
-      "a!queryFilter(
-  field: \"title\",
-  operator: \"includes\",
-  value: \"Guide\"
-)",
-      "a!queryFilter(
-  field: recordType!ABC Book.fields.title,
-  operator: \"=\",
-  value: \"Guide\"
-)"
+      "a!queryFilter(\n  field: \"title\",\n  operator: \"in\",\n  value: \"Guide\"\n)",
+      "a!queryFilter(\n  field: \"title\",\n  operator: \"includes\",\n  value: \"Guide\"\n)",
+      "a!queryFilter(\n  field: recordType!ABC Book.fields.title,\n  operator: \"=\",\n  value: \"Guide\"\n)"
     ],
     "ans": "opcion_b"
   },
   {
     "id": 280,
     "tipo": "Radio",
-    "q": "You need to quickly view the structure of an application, its packages, and supporting documentation.
-
-Which Appian Designer view should you use?",
+    "q": "You need to quickly view the structure of an application, its packages, and supporting documentation.\n\nWhich Appian Designer view should you use?",
     "opts": [
       "Monitor",
       "Deploy",
@@ -3653,11 +3088,7 @@ Which Appian Designer view should you use?",
   {
     "id": 282,
     "tipo": "Radio",
-    "q": "You created an expression rule that was deployed to production on January 12, 2022.
-
-The object has “form type” as a rule input, as well as several other rule inputs for characteristics describing the logged in user. Given values for these inputs, the rule returns a set of form instructions for the specified type of form as applicable to the logged in user.
-
-What is the most important action to take with regards to the object description?",
+    "q": "You created an expression rule that was deployed to production on January 12, 2022.\n\nThe object has “form type” as a rule input, as well as several other rule inputs for characteristics describing the logged in user. Given values for these inputs, the rule returns a set of form instructions for the specified type of form as applicable to the logged in user.\n\nWhat is the most important action to take with regards to the object description?",
     "opts": [
       "Set an object description that reads: “Returns a set of form instructions to display, given the type of form and characteristics of the logged in user”.",
       "Save a rule input of type ‘text’ for the object called ‘objectDescription’, and set a text value that generally describes the object such that other developers could quickly gain understanding of the object’s purpose.",
@@ -3701,11 +3132,7 @@ What is the most important action to take with regards to the object description
   {
     "id": 286,
     "tipo": "Radio",
-    "q": "You built a grid field with the data source as a query entity.
-
-You want to add a search box to the grid using Appian’s out-of-the-box functionality. You set the parameter of showSearchBox to “True”, but the search box is still not appearing.
-
-Why is the search box NOT appearing?",
+    "q": "You built a grid field with the data source as a query entity.\n\nYou want to add a search box to the grid using Appian’s out-of-the-box functionality. You set the parameter of showSearchBox to “True”, but the search box is still not appearing.\n\nWhy is the search box NOT appearing?",
     "opts": [
       "The search box only appears when data is populated in the grid.",
       "The grid is on an interface that needs to be placed within a report object.",
@@ -3716,45 +3143,18 @@ Why is the search box NOT appearing?",
   {
     "id": 287,
     "tipo": "Radio",
-    "q": "You want to replace any invalid email addresses in a list of email addresses with the word ‘invalid’.
-
-A rule already exists within your application which determines if an email address format is valid:
-“MAIL_isValidEmail()”. This rule takes in a single email address and returns either “True” or False”.
-
-Which code snippet will return the desired output?",
+    "q": "You want to replace any invalid email addresses in a list of email addresses with the word ‘invalid’.\n\nA rule already exists within your application which determines if an email address format is valid:\n“MAIL_isValidEmail()”. This rule takes in a single email address and returns either “True” or False”.\n\nWhich code snippet will return the desired output?",
     "opts": [
-      "a!forEach(
-  expression: ri!inputValues,
-  items: rule!MAIL_isValidEmail(email: fv!item)
-)",
-      "rule!MAIL_isValidEmail(
-  email: a!forEach(ri!inputValues)
-)",
-      "a!forEach(
-  items: ri!inputValues,
-  expression: if(
-    rule!MAIL_isValidEmail(email: fv!item),
-    fv!item,
-    \"invalid\"
-  )
-)"
+      "a!forEach(\n  expression: ri!inputValues,\n  items: rule!MAIL_isValidEmail(email: fv!item)\n)",
+      "rule!MAIL_isValidEmail(\n  email: a!forEach(ri!inputValues)\n)",
+      "a!forEach(\n  items: ri!inputValues,\n  expression: if(\n    rule!MAIL_isValidEmail(email: fv!item),\n    fv!item,\n    \"invalid\"\n  )\n)"
     ],
     "ans": "opcion_c"
   },
   {
     "id": 289,
     "tipo": "Radio",
-    "q": "You are working on an existing process model with three process variables:
-
-1. pv!vehicleID (integer)
-2. pv!vehicle(Custom Data Type (CDT)
-3. pv!dealershipName (text)
-
-You have a script task with an output variable, defined as rule!VIM_getVehicle(vehicleID: pv!vehicleID). The result is saved to pv!vehicle.
-
-The rule VIM_getDealershipName() accepts the dealership ID, which is a field on the vehicle CDT, and returns the dealership name.
-
-What should you update in the process model to set the value for pv!dealershipName?",
+    "q": "You are working on an existing process model with three process variables:\n\n1. pv!vehicleID (integer)\n2. pv!vehicle(Custom Data Type (CDT)\n3. pv!dealershipName (text)\n\nYou have a script task with an output variable, defined as rule!VIM_getVehicle(vehicleID: pv!vehicleID). The result is saved to pv!vehicle.\n\nThe rule VIM_getDealershipName() accepts the dealership ID, which is a field on the vehicle CDT, and returns the dealership name.\n\nWhat should you update in the process model to set the value for pv!dealershipName?",
     "opts": [
       "Move the existing output variable to the inputs tab, and name it “vehicle”. Add output variable defined as rule!VIM_getDealershipName(ac!vehicle.dealershipId) and save that value to pv!dealershipName.",
       "Add another output variable defined as rule!VIM_getDealershipName(pv!vehicle.dealershipId) and save that value to pv!dealershipName.",
@@ -3765,9 +3165,7 @@ What should you update in the process model to set the value for pv!dealershipNa
   {
     "id": 290,
     "tipo": "Flechas",
-    "q": "Match each a!refreshVariable configuration to the appropriate refresh behavior.
-
-Note: Each refresh behavior will be used once, more than once, or not at all.",
+    "q": "Match each a!refreshVariable configuration to the appropriate refresh behavior.\n\nNote: Each refresh behavior will be used once, more than once, or not at all.",
     "lefts": [
       "refreshAlways: true",
       "refreshOnReferencedVarChange: true",
@@ -3782,9 +3180,7 @@ Note: Each refresh behavior will be used once, more than once, or not at all.",
   {
     "id": 291,
     "tipo": "Radio",
-    "q": "You are creating a large, complex interface
-
-Which statement describes a best practice for strategizing code organization?",
+    "q": "You are creating a large, complex interface\n\nWhich statement describes a best practice for strategizing code organization?",
     "opts": [
       "Create individual interface objects for each chunk of code that is logically grouped, especially for those that may be reused in other areas of the application.",
       "Create only one interface object per developer assigned to the feature. This balances the performance cost of calling additional interface objects with the need to prevent developers from overwriting each other.",
@@ -3795,9 +3191,7 @@ Which statement describes a best practice for strategizing code organization?",
   {
     "id": 292,
     "tipo": "Flechas",
-    "q": "You need to implement a new column on an existing database table. This table, its Custom Data Types (CDT), and data store entity are currently in use by an Appian application.
-
-How should you implement this change?",
+    "q": "You need to implement a new column on an existing database table. This table, its Custom Data Types (CDT), and data store entity are currently in use by an Appian application.\n\nHow should you implement this change?",
     "lefts": [
       "Paso 1",
       "Paso 2",
@@ -3814,9 +3208,7 @@ How should you implement this change?",
   {
     "id": 293,
     "tipo": "Radio",
-    "q": "You created a user interface that has a text field. After you type into the text field, you notice the text disappears when you click out of the text field.
-
-What could be the issue?",
+    "q": "You created a user interface that has a text field. After you type into the text field, you notice the text disappears when you click out of the text field.\n\nWhat could be the issue?",
     "opts": [
       "The “Display value” and “saveInto” parameters are incorrectly mapped.",
       "The “readOnly” parameter is set to “True”.",
@@ -3827,11 +3219,7 @@ What could be the issue?",
   {
     "id": 294,
     "tipo": "Radio",
-    "q": "You are reviewing a timesheet submission on a form.
-
-The buttons on the form are: “Cancel”, “Deny”, and “Approve”. Most of the time, users will approve the timesheet.
-
-According to Appian best practices, which button styling is most appropriate on the button labelled “Approve”?",
+    "q": "You are reviewing a timesheet submission on a form.\n\nThe buttons on the form are: “Cancel”, “Deny”, and “Approve”. Most of the time, users will approve the timesheet.\n\nAccording to Appian best practices, which button styling is most appropriate on the button labelled “Approve”?",
     "opts": [
       "Primary",
       "Secondary",
@@ -3842,11 +3230,7 @@ According to Appian best practices, which button styling is most appropriate on 
   {
     "id": 295,
     "tipo": "Radio",
-    "q": "You are constructing an interface that is used as the form of a User Input Task in a process model.
-
-The data entered on the form must be available in the process after the form is submitted.
-
-Which domain prefix should be used for variables in the interface?",
+    "q": "You are constructing an interface that is used as the form of a User Input Task in a process model.\n\nThe data entered on the form must be available in the process after the form is submitted.\n\nWhich domain prefix should be used for variables in the interface?",
     "opts": [
       "ri!",
       "pv!",
@@ -3857,9 +3241,7 @@ Which domain prefix should be used for variables in the interface?",
   {
     "id": 296,
     "tipo": "Radio",
-    "q": "You want to prevent a user from submitting a form when an invalid value is entered.
-
-What should you do?",
+    "q": "You want to prevent a user from submitting a form when an invalid value is entered.\n\nWhat should you do?",
     "opts": [
       "Wrap the Text field in an if statement and display a red card layout when the value is not valid.",
       "Use a rich text display field with “STRONG” style and “NEGATIVE” color when the value is not valid.",
@@ -3903,14 +3285,7 @@ What should you do?",
   {
     "id": 300,
     "tipo": "Radio",
-    "q": "A process model is currently being used to handle job applications.
-
-For each new applicant, a User Input Task is assigned to the human resources (HR) Recruiter group for initial processing.
-Later in the process, users in the HR Supervisor group are sent an email instructing them to schedule the candidate’s final interview. The process is working as expected.
-
-Today, users in the HR Recruiter group requested that they do not receive email notifications for the initial processing of job applications. It is, however, critical for those in the HR Supervisor group to continue receiving e-mails.
-
-How should you address this requirement?",
+    "q": "A process model is currently being used to handle job applications.\n\nFor each new applicant, a User Input Task is assigned to the human resources (HR) Recruiter group for initial processing.\nLater in the process, users in the HR Supervisor group are sent an email instructing them to schedule the candidate’s final interview. The process is working as expected.\n\nToday, users in the HR Recruiter group requested that they do not receive email notifications for the initial processing of job applications. It is, however, critical for those in the HR Supervisor group to continue receiving e-mails.\n\nHow should you address this requirement?",
     "opts": [
       "Update the user input node in the process model to disable notifications for task assignments.",
       "Update the settings in the Admin Console to disable outbound email from Appian.",
@@ -3921,14 +3296,9 @@ How should you address this requirement?",
   {
     "id": 301,
     "tipo": "Radio",
-    "q": "You have a record type ABC_Author, backed by a database table.
-
-You are using the Delete Records smart service to delete an author record.
-
-What are the minimum parameters that need to be passed to the Delete Records smart service?",
+    "q": "You have a record type ABC_Author, backed by a database table.\n\nYou are using the Delete Records smart service to delete an author record.\n\nWhat are the minimum parameters that need to be passed to the Delete Records smart service?",
     "opts": [
-      "You must pass the following data structure:
-a!entityDataIdentifiers(entity: cons!ABC_DES_AUTHOR, identifiers: pv!author[recordType!SSH Author.fields.id])",
+      "You must pass the following data structure:\na!entityDataIdentifiers(entity: cons!ABC_DES_AUTHOR, identifiers: pv!author[recordType!SSH Author.fields.id])",
       "The passed ABC_Author record must be the complete record.",
       "The passed ABC_Author record data must at least contain the primary key value."
     ],
@@ -3937,40 +3307,11 @@ a!entityDataIdentifiers(entity: cons!ABC_DES_AUTHOR, identifiers: pv!author[reco
   {
     "id": 302,
     "tipo": "Radio",
-    "q": "You have a Custom Data Type (CDT), ABC_book. This CDT is backed by a database table, abc_book, with data store entity, ABC_book. There is also a constant that refers to this data store entity, ABC_DSE_BOOK.
-
-You need to write code to pull back entries from the abc_book table as CDT objects. You only want 10 entries, but you need to know the total number of entries in the table.
-
-Which code snippet accomplishes this goal?",
+    "q": "You have a Custom Data Type (CDT), ABC_book. This CDT is backed by a database table, abc_book, with data store entity, ABC_book. There is also a constant that refers to this data store entity, ABC_DSE_BOOK.\n\nYou need to write code to pull back entries from the abc_book table as CDT objects. You only want 10 entries, but you need to know the total number of entries in the table.\n\nWhich code snippet accomplishes this goal?",
     "opts": [
-      "a!queryEntity(
-  entity: cons!ABC_DSE_BOOK,
-  query: a!query(
-    pagingInfo: a!pagingInfo(
-      startIndex: 1,
-      batchSize: 10
-    )
-  ),
-  fetchTotalCount: true
-)",
-      "a!queryEntity(
-  entity: cons!ABC_DSE_BOOK,
-  pagingInfo: a!pagingInfo(
-    startIndex: 1,
-    batchSize: 10
-  ),
-  fetchTotalCount: false
-)",
-      "a!queryEntity(
-  entity: cons!ABC_DSE_BOOK,
-  query: a!query(
-    pagingInfo: a!pagingInfo(
-      startIndex: 1,
-      batchSize: -1
-    )
-  ),
-  fetchTotalCount: false
-)"
+      "a!queryEntity(\n  entity: cons!ABC_DSE_BOOK,\n  query: a!query(\n    pagingInfo: a!pagingInfo(\n      startIndex: 1,\n      batchSize: 10\n    )\n  ),\n  fetchTotalCount: true\n)",
+      "a!queryEntity(\n  entity: cons!ABC_DSE_BOOK,\n  pagingInfo: a!pagingInfo(\n    startIndex: 1,\n    batchSize: 10\n  ),\n  fetchTotalCount: false\n)",
+      "a!queryEntity(\n  entity: cons!ABC_DSE_BOOK,\n  query: a!query(\n    pagingInfo: a!pagingInfo(\n      startIndex: 1,\n      batchSize: -1\n    )\n  ),\n  fetchTotalCount: false\n)"
     ],
     "ans": "opcion_a"
   },
@@ -3997,17 +3338,15 @@ Which code snippet accomplishes this goal?",
     "ans": "opcion_b"
   }
 ];
-var state={queue:[],current:0,correct:0,wrong:0,answers:[],mode:'quick',startTime:0,elapsed:0};
+var state={queue:[],current:0,correct:0,wrong:0,answers:[],mode:'quick'};
 var selectedTypes=['radio','checkbox','flechas'];
 var LETTERS=['A','B','C','D','E','F'];
 var KEYS=['opcion_a','opcion_b','opcion_c','opcion_d','opcion_e','opcion_f'];
-
-// Timer state
 var timerInterval=null;
-var countdownTotal=0;   // >0 = countdown mode (seconds)
-var countdownLeft=0;
-var stopwatchSeconds=0;
-var timerMode='none';   // 'none' | 'countdown' | 'stopwatch'
+var timerMode='none';
+var countdownTotal=3600;
+var countdownLeft=3600;
+var stopwatchSecs=0;
 
 function g(id){return document.getElementById(id);}
 
@@ -4018,7 +3357,6 @@ function showScreen(id){
   window.scrollTo(0,0);
 }
 
-// ── Event wiring ──
 g('btn-quick').addEventListener('click',function(){startQuiz(10,['radio','checkbox','flechas'],'quick');});
 g('btn-exam60').addEventListener('click',function(){startQuiz(60,['radio','checkbox','flechas'],'exam60');});
 g('btn-exam100').addEventListener('click',function(){startQuiz(100,['radio','checkbox','flechas'],'exam100');});
@@ -4033,6 +3371,7 @@ g('btn-retry').addEventListener('click',function(){showScreen('home');});
 g('btn-home').addEventListener('click',function(){showScreen('home');});
 g('review-back').addEventListener('click',function(){showScreen('results');});
 g('timeup-btn').addEventListener('click',function(){g('timeup-overlay').classList.remove('show');showResults();});
+
 ['chip-radio','chip-checkbox','chip-flechas'].forEach(function(id){
   g(id).addEventListener('click',function(){
     this.classList.toggle('active');
@@ -4042,9 +3381,9 @@ g('timeup-btn').addEventListener('click',function(){g('timeup-overlay').classLis
   });
 });
 
-// ── Stats (localStorage wrapped) ──
 function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
 function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+
 function loadStats(){
   g('home-total').textContent=QUESTIONS.length;
   g('home-best').textContent=lsGet('aq_best')||'--';
@@ -4059,66 +3398,43 @@ function saveStats(pct){
 }
 loadStats();
 
-// ── Timer ──
-function fmtTime(secs){
-  var m=Math.floor(secs/60);
-  var s=secs%60;
-  return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+function fmtTime(s){
+  var m=Math.floor(s/60);var sc=s%60;
+  return (m<10?'0':'')+m+':'+(sc<10?'0':'')+sc;
 }
-
+function stopTimer(){if(timerInterval){clearInterval(timerInterval);timerInterval=null;}}
 function startTimer(mode){
-  stopTimer();
-  timerMode=mode;
+  stopTimer();timerMode=mode;
   if(mode==='countdown'){
-    countdownTotal=60*60; // 60 minutes
-    countdownLeft=countdownTotal;
-    g('timer-wrap').style.display='flex';
-    g('timer-bar').style.display='block';
-    g('timer-display').textContent='60:00';
-    g('timer-display').className='timer-display normal';
-    g('timer-bar-fill').style.width='100%';
-    g('timer-bar-fill').className='timer-bar-fill normal';
+    countdownTotal=3600;countdownLeft=3600;
+    g('timer-wrap').style.display='flex';g('timer-bar').style.display='block';
+    g('timer-display').textContent='60:00';g('timer-display').className='timer-display normal';
+    g('timer-bar-fill').style.width='100%';g('timer-bar-fill').className='timer-bar-fill normal';
     timerInterval=setInterval(function(){
       countdownLeft--;
       var pct=(countdownLeft/countdownTotal)*100;
-      var disp=g('timer-display');
-      var bar=g('timer-bar-fill');
-      disp.textContent=fmtTime(countdownLeft);
-      if(countdownLeft<=300){disp.className='timer-display danger';bar.className='timer-bar-fill danger';}
-      else if(countdownLeft<=600){disp.className='timer-display warn';bar.className='timer-bar-fill warn';}
-      bar.style.width=pct+'%';
-      if(countdownLeft<=0){
-        stopTimer();
-        g('timeup-overlay').classList.add('show');
-      }
+      var td=g('timer-display');var tbf=g('timer-bar-fill');
+      td.textContent=fmtTime(countdownLeft);
+      if(countdownLeft<=300){td.className='timer-display danger';tbf.className='timer-bar-fill danger';}
+      else if(countdownLeft<=600){td.className='timer-display warn';tbf.className='timer-bar-fill warn';}
+      tbf.style.width=pct+'%';
+      if(countdownLeft<=0){stopTimer();g('timeup-overlay').classList.add('show');}
     },1000);
   } else if(mode==='stopwatch'){
-    stopwatchSeconds=0;
-    g('timer-wrap').style.display='flex';
-    g('timer-bar').style.display='none';
-    g('timer-display').textContent='00:00';
-    g('timer-display').className='timer-display normal';
-    timerInterval=setInterval(function(){
-      stopwatchSeconds++;
-      g('timer-display').textContent=fmtTime(stopwatchSeconds);
-    },1000);
+    stopwatchSecs=0;
+    g('timer-wrap').style.display='flex';g('timer-bar').style.display='none';
+    g('timer-display').textContent='00:00';g('timer-display').className='timer-display normal';
+    timerInterval=setInterval(function(){stopwatchSecs++;g('timer-display').textContent=fmtTime(stopwatchSecs);},1000);
   } else {
-    g('timer-wrap').style.display='none';
-    g('timer-bar').style.display='none';
+    g('timer-wrap').style.display='none';g('timer-bar').style.display='none';
   }
 }
-
-function stopTimer(){
-  if(timerInterval){clearInterval(timerInterval);timerInterval=null;}
-}
-
-function getElapsedSeconds(){
+function getElapsed(){
   if(timerMode==='countdown') return countdownTotal-countdownLeft;
-  if(timerMode==='stopwatch') return stopwatchSeconds;
+  if(timerMode==='stopwatch') return stopwatchSecs;
   return 0;
 }
 
-// ── Quiz ──
 function startCustom(){
   var count=parseInt(g('cfg-count').value)||20;
   var types=selectedTypes.length?selectedTypes:['radio','checkbox','flechas'];
@@ -4133,7 +3449,6 @@ function startQuiz(count,types,mode){
   var pool=QUESTIONS.filter(function(q){return types.indexOf(q.tipo.toLowerCase())>=0;});
   pool=shuffle(pool).slice(0,count);
   state={queue:pool,current:0,correct:0,wrong:0,answers:[],mode:mode};
-  // Set timer mode
   if(mode==='exam60') startTimer('countdown');
   else if(mode==='exam100'||mode==='full'||mode==='custom') startTimer('stopwatch');
   else startTimer('none');
@@ -4144,11 +3459,10 @@ function renderQuestion(){
   var q=state.queue[state.current];
   var total=state.queue.length;
   g('q-counter').textContent=(state.current+1)+' / '+total;
-  g('q-score').textContent=state.correct+' ✓';
+  g('q-score').textContent=state.correct+' \u2713';
   g('progress-fill').style.width=((state.current/total)*100)+'%';
-  var nb=g('next-btn');
-  nb.classList.remove('show');
-  nb.textContent=state.current===total-1?'Finish ✓':'Next →';
+  var nb=g('next-btn');nb.classList.remove('show');
+  nb.textContent=state.current===total-1?'Finish \u2713':'Next \u2192';
   var body=g('quiz-body');body.innerHTML='';
   var tipo=q.tipo.toLowerCase();
   if(tipo==='radio') renderRadio(q,body);
@@ -4158,7 +3472,7 @@ function renderQuestion(){
 function mk(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!==undefined)e.innerHTML=html;return e;}
 function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 function rt(text){
-  if(!text)return '';
+  if(!text) return '';
   var isCode=text.indexOf('\n')>=0&&(text.indexOf('(')>=0||text.indexOf('{')>=0||text.indexOf('local!')>=0||text.indexOf('rule!')>=0||text.indexOf('a!')>=0||text.indexOf('pv!')>=0);
   return isCode?'<span class="q-code">'+esc(text)+'</span>':esc(text);
 }
@@ -4172,19 +3486,20 @@ function renderRadio(q,body){
     btn.innerHTML='<span class="opt-letter">'+LETTERS[i]+'</span><span class="opt-text">'+rt(text)+'</span>';
     (function(key){
       btn.addEventListener('click',function(){
-        if(opts.dataset.answered)return;
+        if(opts.dataset.answered) return;
         opts.dataset.answered='1';
         var isOk=key===q.ans;
         var all=opts.querySelectorAll('.option');
         for(var k=0;k<all.length;k++){
           all[k].classList.add('disabled');
           var bk=all[k].getAttribute('data-key');
-          if(bk===q.ans)all[k].classList.add('correct-reveal');
-          if(bk===key&&!isOk)all[k].classList.add('wrong');
-          if(bk===key&&isOk)all[k].classList.add('correct');
+          if(bk===q.ans) all[k].classList.add('correct-reveal');
+          if(bk===key&&!isOk) all[k].classList.add('wrong');
+          if(bk===key&&isOk) all[k].classList.add('correct');
         }
         recordAnswer(q,isOk?'correct':'wrong');
-        showFb(fb,isOk);g('next-btn').classList.add('show');
+        showFb(fb,isOk);
+        g('next-btn').classList.add('show');
       });
     })(KEYS[i]);
     opts.appendChild(btn);
@@ -4203,7 +3518,7 @@ function renderCheckbox(q,body){
     btn.innerHTML='<span class="opt-letter">'+LETTERS[i]+'</span><span class="opt-text">'+rt(text)+'</span>';
     (function(key){
       btn.addEventListener('click',function(){
-        if(opts.dataset.answered)return;
+        if(opts.dataset.answered) return;
         var idx=selected.indexOf(key);
         if(idx>=0){selected.splice(idx,1);btn.classList.remove('selected');}
         else{selected.push(key);btn.classList.add('selected');}
@@ -4213,31 +3528,32 @@ function renderCheckbox(q,body){
     opts.appendChild(btn);
   });
   sub.addEventListener('click',function(){
-    if(opts.dataset.answered)return;
+    if(opts.dataset.answered) return;
     opts.dataset.answered='1';sub.disabled=true;
     var isOk=correctSet.length===selected.length&&correctSet.every(function(k){return selected.indexOf(k)>=0;});
     var all=opts.querySelectorAll('.option');
     for(var k=0;k<all.length;k++){
       all[k].classList.add('disabled');
       var bk=all[k].getAttribute('data-key');
-      if(correctSet.indexOf(bk)>=0)all[k].classList.add('correct-reveal');
-      if(selected.indexOf(bk)>=0&&correctSet.indexOf(bk)<0)all[k].classList.add('wrong');
+      if(correctSet.indexOf(bk)>=0) all[k].classList.add('correct-reveal');
+      if(selected.indexOf(bk)>=0&&correctSet.indexOf(bk)<0) all[k].classList.add('wrong');
     }
     recordAnswer(q,isOk?'correct':'wrong');
-    showFb(fb,isOk);g('next-btn').classList.add('show');
+    showFb(fb,isOk);
+    g('next-btn').classList.add('show');
   });
   body.appendChild(opts);body.appendChild(sub);body.appendChild(fb);
 }
 function renderFlechas(q,body){
   body.appendChild(mk('span','q-type-badge badge-match','Matching'));
   var qt=mk('div','q-text');qt.innerHTML=rt(q.q);body.appendChild(qt);
-  body.appendChild(mk('div','match-instruction','↔ Match each item on the left.'));
+  body.appendChild(mk('div','match-instruction','\u2194 Match each item on the left.'));
   var container=mk('div','match-container');var fb=mk('div','feedback-box');
   var allR=shuffle(q.rights.slice());var selects=[];
   q.lefts.forEach(function(left,i){
     var pair=mk('div','match-pair');
     var lEl=mk('div','match-left');lEl.innerHTML=rt(left);
-    var arr=mk('div','match-arrow','→');
+    var arr=mk('div','match-arrow','\u2192');
     var sel=document.createElement('select');sel.className='match-select';
     var ph=document.createElement('option');ph.value='';ph.textContent='-- Select --';sel.appendChild(ph);
     allR.forEach(function(r){
@@ -4245,11 +3561,12 @@ function renderFlechas(q,body){
       o.textContent=r.length>52?r.slice(0,52)+'...':r;o.title=r;sel.appendChild(o);
     });
     selects.push({sel:sel,correct:q.rights[i]});
-    pair.appendChild(lEl);pair.appendChild(arr);pair.appendChild(sel);container.appendChild(pair);
+    pair.appendChild(lEl);pair.appendChild(arr);pair.appendChild(sel);
+    container.appendChild(pair);
   });
   var sub=mk('button','submit-btn','Check Answers');
   sub.addEventListener('click',function(){
-    if(container.dataset.answered)return;
+    if(container.dataset.answered) return;
     var allFilled=selects.every(function(s){return s.sel.value!=='';});
     if(!allFilled){alert('Please select all matches.');return;}
     container.dataset.answered='1';sub.disabled=true;
@@ -4265,18 +3582,19 @@ function renderFlechas(q,body){
       s.sel.disabled=true;
     });
     recordAnswer(q,allOk?'correct':'wrong');
-    showFb(fb,allOk);g('next-btn').classList.add('show');
+    showFb(fb,allOk);
+    g('next-btn').classList.add('show');
   });
   body.appendChild(container);body.appendChild(sub);body.appendChild(fb);
 }
 function showFb(fb,isOk){
   fb.classList.add('show');
-  if(isOk){fb.className='feedback-box show fb-correct';fb.innerHTML='<div class="fb-label">✓ Correct!</div>Great job!';}
-  else{fb.className='feedback-box show fb-wrong';fb.innerHTML='<div class="fb-label">✗ Incorrect</div>Review this topic in the Appian documentation.';}
+  if(isOk){fb.className='feedback-box show fb-correct';fb.innerHTML='<div class="fb-label">\u2713 Correct!</div>Great job!';}
+  else{fb.className='feedback-box show fb-wrong';fb.innerHTML='<div class="fb-label">\u2717 Incorrect</div>Review this topic in the Appian documentation.';}
 }
 function recordAnswer(q,status){
-  if(status==='correct')state.correct++;else state.wrong++;
-  g('q-score').textContent=state.correct+' ✓';
+  if(status==='correct') state.correct++; else state.wrong++;
+  g('q-score').textContent=state.correct+' \u2713';
   state.answers.push({qid:q.id,status:status,qText:q.q});
 }
 function nextQuestion(){
@@ -4284,8 +3602,6 @@ function nextQuestion(){
   if(state.current>=state.queue.length){stopTimer();showResults();}
   else{renderQuestion();window.scrollTo(0,0);}
 }
-
-// ── Results ──
 function showResults(){
   var total=state.queue.length;
   var pct=Math.round((state.correct/total)*100);
@@ -4294,16 +3610,13 @@ function showResults(){
   g('rs-wrong').textContent=state.wrong;
   g('rs-total').textContent=total;
   g('rs-skip').textContent=total-state.correct-state.wrong;
-  // SVG circle (r=50 -> circumference=314.2)
   var circ=314.2;
   g('rc-circle').style.strokeDashoffset=''+(circ-(pct/100)*circ);
-  // Time display
-  var elapsed=getElapsedSeconds();
-  var tbox=g('result-time-box');
+  var elapsed=getElapsed();
   if(timerMode==='none'){
-    tbox.style.display='none';
+    g('result-time-box').style.display='none';
   } else {
-    tbox.style.display='block';
+    g('result-time-box').style.display='block';
     g('result-time-val').textContent=fmtTime(elapsed);
     g('result-time-lbl').textContent=timerMode==='countdown'?'Time used (of 60 min)':'Time taken';
   }
@@ -4320,7 +3633,7 @@ function showReview(){
     item.innerHTML='<div class="ri-num">Q'+(i+1)+' &middot; ID '+a.qid+'</div>'
       +'<div class="ri-q">'+esc(a.qText.slice(0,120))+(a.qText.length>120?'...':'')+'</div>'
       +'<div class="ri-badge '+(a.status==='correct'?'c':'w')+'">'
-      +(a.status==='correct'?'✓ Correct':'✗ Wrong')+'</div>';
+      +(a.status==='correct'?'\u2713 Correct':'\u2717 Wrong')+'</div>';
     list.appendChild(item);
   });
   showScreen('review');
